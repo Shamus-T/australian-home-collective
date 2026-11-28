@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-11-24",
+  "updatedOn": "2026-11-29",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -454,10 +454,10 @@
     {
       "guidePath": "/guides/bedroom-essentials-for-a-more-comfortable-home/",
       "title": "Bedroom Essentials for a More Comfortable Home",
-      "reviewedOn": "2026-11-06",
+      "reviewedOn": "2026-11-29",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "7c8dda0f9d5b1adc028c7fdf799374b129ba3166cd4db628f388ad31bf65ed3b",
+      "reviewedSourceSha256": "cc32f6f099b008b3738453daa866ac51df7f847454cfee87ec0622a59cfe831b",
       "requiredProductTypes": [
         {
           "label": "Bedding, bedside lights and window coverings",
@@ -489,7 +489,7 @@
         "/guides/bedroom-wardrobe-organisation-what-to-sort-before-buying-storage/",
         "/guides/under-bed-storage-what-to-measure-before-you-buy/"
       ],
-      "reviewScope": "4 November: exact Beds n Dreams product variants, current Queensland order availability, dimensions, construction, two-year warranty, limited range reviews and safety/setup boundaries reviewed. Three selected products added; no universal compatibility or nationwide stock claim. See docs/editorial/beds-n-dreams-bedroom-research-2026-11-04.md. Other product dates retained. 6 November: verified Onebed Essential Queen, 25 cm foam mattress against this article’s use case and the current orderable offer."
+      "reviewScope": "4 November: exact Beds n Dreams product variants, current Queensland order availability, dimensions, construction, two-year warranty, limited range reviews and safety/setup boundaries reviewed. Three selected products added; no universal compatibility or nationwide stock claim. See docs/editorial/beds-n-dreams-bedroom-research-2026-11-04.md. Other product dates retained. 6 November: verified Onebed Essential Queen, 25 cm foam mattress against this article’s use case and the current orderable offer. 29 November: added confirmed Queensland out-of-stock advice for the exact Capri Natural bedside variant; removed the stale available claim in the bedside comparison. Approved destinations, imagery, historical specifications and commission evidence retained. No nationwide availability inference. Evidence: tmp/availability-2026-11-29/."
     },
     {
       "guidePath": "/guides/bedroom-lighting-and-window-coverings-what-to-compare-before-you-buy/",
@@ -524,10 +524,10 @@
     {
       "guidePath": "/guides/bedroom-storage-ideas-small-australian-rooms/",
       "title": "Bedroom Storage Ideas for Small Australian Rooms",
-      "reviewedOn": "2026-11-06",
+      "reviewedOn": "2026-11-29",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "5961602eb2ecb67ad1b097d0b70867f833d12604725e3d0de81bed3b029bacd7",
+      "reviewedSourceSha256": "13c1c8fc31f2a279261eda9679a66ada0c7b5aaf4fd087010eb5ffe7f2a70aeb",
       "requiredProductTypes": [
         {
           "label": "Two-drawer bedside storage",
@@ -552,7 +552,7 @@
         "/guides/bedroom-wardrobe-organisation-what-to-sort-before-buying-storage/",
         "/guides/under-bed-storage-what-to-measure-before-you-buy/"
       ],
-      "reviewScope": "3 November 2026: approved Beds n Dreams campaign, exact variants, dimensions, materials, warranty limitations, owner feedback, recall search and Queensland availability checked. Buying choices added without hands-on or nationwide-stock claims; older unrelated product research dates retained. See docs/editorial/beds-n-dreams-launch-2026-11-03.md. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit."
+      "reviewScope": "3 November 2026: approved Beds n Dreams campaign, exact variants, dimensions, materials, warranty limitations, owner feedback, recall search and Queensland availability checked. Buying choices added without hands-on or nationwide-stock claims; older unrelated product research dates retained. See docs/editorial/beds-n-dreams-launch-2026-11-03.md. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit. 29 November: added confirmed Queensland out-of-stock advice for the exact Capri Natural bedside variant; removed the stale available claim in the bedside comparison. Approved destinations, imagery, historical specifications and commission evidence retained. No nationwide availability inference. Evidence: tmp/availability-2026-11-29/."
     },
     {
       "guidePath": "/guides/bedroom-wardrobe-organisation-what-to-sort-before-buying-storage/",
@@ -586,10 +586,10 @@
     {
       "guidePath": "/guides/bedside-table-setup-what-to-check-before-you-buy/",
       "title": "A Bedside Table That Fits the Room and Routine",
-      "reviewedOn": "2026-11-15",
+      "reviewedOn": "2026-11-29",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "fd0e523190a3033f68002c0b9b4a26ebad467edaeb84eed1bcbf25d7a804934c",
+      "reviewedSourceSha256": "b74e4d677bc1f1158caff750bc3fdf30888151681a61af6c55cb55dd9283fb4f",
       "requiredProductTypes": [
         {
           "label": "Bedside tables for lower and higher mattress setups",
@@ -604,7 +604,7 @@
         "/guides/bedroom-wardrobe-organisation-what-to-sort-before-buying-storage/",
         "/guides/under-bed-storage-what-to-measure-before-you-buy/"
       ],
-      "reviewScope": "3 November 2026: approved Beds n Dreams campaign, exact variants, dimensions, materials, warranty limitations, owner feedback, recall search and Queensland availability checked. Buying choices added without hands-on or nationwide-stock claims; older unrelated product research dates retained. See docs/editorial/beds-n-dreams-launch-2026-11-03.md. 15 November: Queensland stock rechecked for both bedside options. Regional warning added for Brooklyn."
+      "reviewScope": "3 November 2026: approved Beds n Dreams campaign, exact variants, dimensions, materials, warranty limitations, owner feedback, recall search and Queensland availability checked. Buying choices added without hands-on or nationwide-stock claims; older unrelated product research dates retained. See docs/editorial/beds-n-dreams-launch-2026-11-03.md. 15 November: Queensland stock rechecked for both bedside options. Regional warning added for Brooklyn. 29 November: added confirmed Queensland out-of-stock advice for the exact Capri Natural bedside variant; removed the stale available claim in the bedside comparison. Approved destinations, imagery, historical specifications and commission evidence retained. No nationwide availability inference. Evidence: tmp/availability-2026-11-29/."
     },
     {
       "guidePath": "/guides/best-kitchen-storage-ideas-small-australian-homes/",
