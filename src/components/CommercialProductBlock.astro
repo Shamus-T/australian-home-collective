@@ -25,6 +25,7 @@ interface Props {
   shortlist?: Record<string, string>;
   comparisonDetails?: Record<string, { reason: string; fit: string; tradeoff: string; minimumWidthMm?: number; decisionLabel?: string; jumpLabel?: string; essentialFit?: string }>;
   compactComparison?: boolean;
+  suitabilityFirst?: boolean;
 }
 
 const {
@@ -36,6 +37,7 @@ const {
   shortlist,
   comparisonDetails = {},
   compactComparison = false,
+  suitabilityFirst = false,
   accessoryTitle = "Optional setup accessories",
   accessoryIntro = "These do not replace the appliance. Check what is included and buy an extra only when it solves a specific setup problem.",
 } = Astro.props;
@@ -79,6 +81,7 @@ const formatDate = (date: string) =>
     class:list={[`commercial-product-block commercial-product-block--${displayVariant}`, { 'commercial-product-block--appliance': Object.keys(comparisonDetails).length > 0, 'commercial-product-block--compact': compactComparison, 'commercial-product-block--widths': compareByWidth, 'commercial-product-block--fit': showFitNotes }]}
     aria-labelledby={sectionId}
     data-commercial-product-block
+    data-suitability-first={suitabilityFirst || undefined}
     data-accessory-product-ids={accessoryProductIds.join(" ")}
     data-affiliate-endpoint={AFFILIATE_CLICK_ENDPOINT}
     data-analytics-session-key={ANALYTICS_SESSION_KEY}
@@ -127,7 +130,7 @@ const formatDate = (date: string) =>
                     <CommercialProductNameLink product={product} offer={retailers.get(product.id)![0]} />{" "}
                   {!showFitNotes && <span class="commercial-comparison-type">{product.productType}</span>}</span>
                 </th>
-                <td data-label="May suit">{comparisonDetails[product.id]?.reason ?? product.suitability.suits[0]}</td>
+                <td class="suitability-cell" data-label="May suit">{comparisonDetails[product.id]?.reason ?? product.suitability.suits[0]}</td>
                 <td class:list={[{ "fit-cell": showFitNotes }]} data-label="Check first">
                   {showFitNotes ? <details class="fit-notes">
                     <summary>Check installation details</summary>
@@ -352,6 +355,8 @@ const formatDate = (date: string) =>
     .commercial-product-block--compact .commercial-comparison-identity { min-width: 0; }
   }
   @media (max-width: 767px) {
+    .commercial-product-block[data-suitability-first] .commercial-product-comparison tbody th { order: -4; }
+    .commercial-product-block[data-suitability-first] .commercial-product-comparison .suitability-cell { order: -3; }
     .commercial-product-block--widths .opening-widths { gap: 0 .8rem; }
     .commercial-product-block--widths .opening-widths span { display: none; }
     .commercial-product-block--fit .commercial-product-comparison tbody tr { display: flex; flex-direction: column; }

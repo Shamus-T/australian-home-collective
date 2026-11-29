@@ -3557,10 +3557,10 @@
     {
       "guidePath": "/guides/washing-machine-and-dryer-space-what-to-measure-before-buying-storage/",
       "title": "Washing Machine Dimensions Australia: What to Measure Before Buying",
-      "reviewedOn": "2026-11-18",
+      "reviewedOn": "2026-11-29",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "d73eedd0f576b5b481e782a93916f8051f6361d1e2737185d5849c72aa41f4f1",
+      "reviewedSourceSha256": "d3e026f3eb8d1a0f8a243ff4cb722fdf9c782230afbcc44425527c6645262236",
       "requiredProductTypes": [
         {
           "label": "Front load washing machine",
@@ -3590,7 +3590,7 @@
         "/guides/laundry-drying-space-what-to-measure-before-buying-airers-or-racks/",
         "/guides/laundry-tub-storage-what-to-check-before-buying-under-sink-organisers/"
       ],
-      "reviewScope": "1 November conversion follow-up: exact narrow-fridge and standard dishwasher research, clean retailer availability checks for all offers in these three guides, shorter chooser copy and grouped approved Bosch stack links. Existing product technical evidence retained unless explicitly refreshed. 4 November mobile buying-journey follow-up: shortened repeated pre-comparison advice, added need-led comparison jumps and retained exact-model installation limits, existing approved offers and artwork. Product selection/specifications unchanged; this is a presentation review, not a fresh stock check. See docs/editorial/mobile-buying-journey-2026-11-04.md. 8 November: checked washer fit figures and brought approved retailer buttons alongside the mobile fit decision. 18 November buying-journey repair: fit guidance precedes long product cards; essential installation limits stay visible beside the existing approved offers. No new products, destinations, price or stock claims."
+      "reviewScope": "1 November conversion follow-up: exact narrow-fridge and standard dishwasher research, clean retailer availability checks for all offers in these three guides, shorter chooser copy and grouped approved Bosch stack links. Existing product technical evidence retained unless explicitly refreshed. 4 November mobile buying-journey follow-up: shortened repeated pre-comparison advice, added need-led comparison jumps and retained exact-model installation limits, existing approved offers and artwork. Product selection/specifications unchanged; this is a presentation review, not a fresh stock check. See docs/editorial/mobile-buying-journey-2026-11-04.md. 8 November: checked washer fit figures and brought approved retailer buttons alongside the mobile fit decision. 18 November buying-journey repair: fit guidance precedes long product cards; essential installation limits stay visible beside the existing approved offers. No new products, destinations, price or stock claims. 29 November: clarified body versus installation measurements and 600 mm niche limitations; laundry-only mobile suitability precedes retailer links. Existing exact-model evidence, approved destinations and artwork retained. See docs/editorial/laundry-comparison-review-2026-11-29.md."
     },
     {
       "guidePath": "/guides/what-size-air-conditioner-do-i-need/",
