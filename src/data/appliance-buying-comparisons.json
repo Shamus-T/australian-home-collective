@@ -33,16 +33,16 @@
     "fit": "600mm wide × 845mm high × 600mm deep body.",
     "tradeoff": "Allow 1,155mm door-open depth plus standing room. Check tall items beneath the tray, the cavity and worktop arrangement; no matching cabinet-door installation.",
     "jumpLabel": "60 cm · cutlery tray",
-    "decisionLabel": "Separate cutlery tray · 845 mm high with worktop fitted",
-    "essentialFit": "Visible appliance front. 845 mm high with its worktop fitted; confirm the permitted underbench arrangement before ordering."
+    "decisionLabel": "60 cm freestanding · separate cutlery tray",
+    "essentialFit": "Body with worktop: 600 mm wide × 845 mm high × 600 mm deep. These are appliance dimensions, not verified cavity allowances. Confirm the opening, hose route and underbench arrangement. No matching cabinet panel."
   },
   "bosch-sps6iki01a-good-guys": {
-    "reason": "A narrow freestanding installation: 10 place settings and an upper cutlery/knife rack, not a full third drawer.",
+    "reason": "A narrower visible-front replacement with 10 place settings. The upper knife rack is not a full cutlery drawer; check bulky pans against the baskets.",
     "fit": "With the worktop fitted the body is 450 mm wide, 845 mm high and 600 mm deep. Check the installation drawing against the narrowest point of your opening and leave room for hoses and loading.",
     "tradeoff": "The narrower baskets take less bulky cookware. Check your largest pan against the rack.",
     "jumpLabel": "45 cm slimline",
-    "decisionLabel": "Slimline · 450 mm body, 1,155 mm deep with door open",
-    "essentialFit": "Visible appliance front, 450 mm body width and 845 mm height with worktop fitted. Confirm the cavity and hose route; not a cabinet-panel model."
+    "decisionLabel": "45 cm freestanding · slimline baskets",
+    "essentialFit": "Body with worktop: 450 mm wide × 845 mm high × 600 mm deep. Check the required cavity and hose route, not width alone. Not a cabinet-panel model."
   },
   "westinghouse-wtm4302wd-r-good-guys": {
     "reason": "Top freezer with 329 L of fresh-food space, 21 L more than the LG.",
@@ -75,8 +75,8 @@
     "fit": "Allow at least 550 mm of cabinet depth and 1,155 mm with the door open. The matching front panel is a separate purchase.",
     "tradeoff": "Have the installer check panel weight, kickboard clearance, fixing points and hoses.",
     "jumpLabel": "Matching cabinet door",
-    "decisionLabel": "Fully integrated · 600 mm wide × 815–875 mm high opening",
-    "essentialFit": "For a matching cabinet door: needs a separately supplied furniture panel and fitting. Not a finished-front freestanding replacement."
+    "decisionLabel": "60 cm fully integrated · cabinet panel",
+    "essentialFit": "Niche: 600 mm wide × 815–875 mm high × at least 550 mm deep. Needs a separately supplied furniture panel and fitting; check the panel, plinth and hoses with the installer."
   },
   "tgg-gap-haier-hrf510fhs": {
     "reason": "French doors, a lower freezer drawer and a refillable water tank.",
@@ -95,7 +95,7 @@
     "fit": "The drawing specifies a cut-out 580 mm deep. The body is 598 mm deep, so the front can project beyond the cabinet. Allow 1,175 mm with the door open, plus space to load it.",
     "tradeoff": "A lower cutlery basket takes up some plate space.",
     "jumpLabel": "60 cm · cutlery basket",
-    "decisionLabel": "Cutlery basket · 600 mm wide × 850 mm high cut-out",
-    "essentialFit": "The complete appliance needs the 850 mm-high cut-out shown by Westinghouse. The 820 mm underbench arrangement requires its removable top to be taken off."
+    "decisionLabel": "60 cm freestanding · cutlery basket",
+    "essentialFit": "Cut-out: 600 mm wide × 850 mm high × 580 mm deep. The 598 mm-deep appliance can project beyond it. The separate 820 mm underbench arrangement requires top removal; confirm the permitted installation."
   }
 }

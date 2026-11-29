@@ -52,7 +52,7 @@ const faqs = [
   category="Kitchen"
   date="Updated November 2026"
   datePublished="2026-07-23"
-  dateModified="2026-11-18"
+  dateModified="2026-11-29"
   readingTime="10 minute read"
   faqs={faqs}
   showAffiliateDisclosure={false}
@@ -63,9 +63,10 @@ const faqs = [
   <CommercialProductBlock
     guidePath="/guides/dishwasher-sizes-australia/"
     title="Which dishwasher fits your opening?"
-    intro="First measure the narrowest width and the height under your bench. For a visible appliance front, compare the 45 cm slimline and two 60 cm models. For a matching cabinet door, start with the integrated model."
-    variant="comparison" compactComparison comparisonDetails={applianceComparisons}
+    intro="First measure the narrowest width, height and depth of your opening. Choose the installation type before the rack layout: a visible appliance front or a matching cabinet panel. The 45 cm and 60 cm labels describe formats, not a guarantee of fit; check the model-specific body and cavity figures below."
+    variant="comparison" compactComparison suitabilityFirst comparisonDetails={applianceComparisons}
   >
+    <Fragment slot="setup-link"><a href="#dishwasher-types-heading">Other installation types</a></Fragment>
     <Fragment slot="after-comparison">
     <p>Still measuring? <a href="#dishwasher-dimensions-heading">Check the cavity, hose route and door swing</a>. For a drawer or built-under replacement, <a href="#dishwasher-types-heading">check the installation type</a> before choosing.</p>
   <section aria-labelledby="dishwasher-choice-heading">
