@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-12-01",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -250,10 +250,10 @@
     {
       "guidePath": "/guides/bathroom-essentials-australian-homes/",
       "title": "Bathroom Essentials for Australian Homes",
-      "reviewedOn": "2026-11-14",
+      "reviewedOn": "2026-12-01",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "1be7acebfdd7fa725d8fa0ccf72e5629b0642e508e2be6817ee2c34160f348a2",
+      "reviewedSourceSha256": "b7de25d484c7e34a010b1bc8a13b7d3cce7d1ffdfbb10e6812d193caf1f04a40",
       "requiredProductTypes": [
         {
           "label": "Bath mat",
@@ -292,7 +292,7 @@
         "/guides/bathroom-vanity-storage-what-to-sort-before-buying-organisers/",
         "/guides/small-bathroom-storage-what-to-check-before-buying-shelves-or-caddies/"
       ],
-      "reviewScope": "Approved 18 October commercial repair: clean destination and stock review, exact-model retailer additions where applicable, researched product/variant selection and practical comparisons. Existing unrelated product research dates retained. National retailer listing availability is not postcode-level stock assurance. No affiliate redirects opened. 6 November: Macho AC6507 Single Robe Hook, Chrome reviewed for this buying decision; account-issued deep link verified offline. 9 November: Cooper bath towel sizing, single-item Brisbane standard delivery and approved Lorraine Lea link checked. 14 November: the navy Bambury Microplush fills the bath-mat gap, with measured fit, manufacturer care, cart postage and exact feed link checked."
+      "reviewScope": "Approved 18 October commercial repair: clean destination and stock review, exact-model retailer additions where applicable, researched product/variant selection and practical comparisons. Existing unrelated product research dates retained. National retailer listing availability is not postcode-level stock assurance. No affiliate redirects opened. 6 November: Macho AC6507 Single Robe Hook, Chrome reviewed for this buying decision; account-issued deep link verified offline. 9 November: Cooper bath towel sizing, single-item Brisbane standard delivery and approved Lorraine Lea link checked. 14 November: the navy Bambury Microplush fills the bath-mat gap, with measured fit, manufacturer care, cart postage and exact feed link checked. Monthly pricing review 1 December 2026: removed unrenewed numeric price/delivery examples; model, fit, imagery and approved retailer destinations retained. Kitchen shortlist presentation and its intentional omission of manufacturer prices retained; dormant Breville manufacturerPrice removed."
     },
     {
       "guidePath": "/guides/bathroom-product-storage-what-to-sort-before-buying-organisers/",
@@ -2306,10 +2306,10 @@
     {
       "guidePath": "/guides/pantry-storage-ideas-australian-kitchens/",
       "title": "Pantry Storage Ideas for Australian Kitchens",
-      "reviewedOn": "2026-11-09",
+      "reviewedOn": "2026-12-01",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "b276d74356f9164287f80b8a227068a20859f7997e9681c4b6531cf2d9973a6c",
+      "reviewedSourceSha256": "e3c7bb9aac65f0bc913ad378d01fd0e9ef5c441da9cbfa0a2c9e8db1436babd7",
       "requiredProductTypes": [
         {
           "label": "11-inch pantry turntable",
@@ -2351,7 +2351,7 @@
       "contextualRoutes": [
         "/guides/pantry-storage-what-to-measure-before-buying-organisers/"
       ],
-      "reviewScope": "26 October 2026: small-jar organiser 85145 and/or Victorinox 5.2063.20 researched and added, with seller/warranty limits and dimension reconciliation. Other products retain prior reviews. See docs/editorial/commercial-gap-pantry-prep-2026-10-26.md. 9 November 2026: checked the HPL510 bulk rice case, lid clearance, AU supplier identity, postcode freight and exact account-issued Good Buyz link."
+      "reviewScope": "26 October 2026: small-jar organiser 85145 and/or Victorinox 5.2063.20 researched and added, with seller/warranty limits and dimension reconciliation. Other products retain prior reviews. See docs/editorial/commercial-gap-pantry-prep-2026-10-26.md. 9 November 2026: checked the HPL510 bulk rice case, lid clearance, AU supplier identity, postcode freight and exact account-issued Good Buyz link. Monthly pricing review 1 December 2026: removed unrenewed numeric price/delivery examples; model, fit, imagery and approved retailer destinations retained. Kitchen shortlist presentation and its intentional omission of manufacturer prices retained; dormant Breville manufacturerPrice removed."
     },
     {
       "guidePath": "/guides/pantry-storage-what-to-measure-before-buying-organisers/",
@@ -2487,10 +2487,10 @@
     {
       "guidePath": "/guides/pet-feeding-station-ideas-for-australian-homes/",
       "title": "Pet Feeding Station Ideas for Australian Homes",
-      "reviewedOn": "2026-11-14",
+      "reviewedOn": "2026-12-01",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "4a3b2d6675ea063f068a57d3b82f824c041a9051106201aacce6ade812d5c454",
+      "reviewedSourceSha256": "4e338ff2ca3fba74674ca1da159c8d54ce84b2bdd40953318d033937d391c7fd",
       "requiredProductTypes": [
         {
           "label": "Two-cup slow-feeding dog bowl",
@@ -2522,7 +2522,7 @@
         "/guides/pet-travel-essentials-what-to-check-before-buying-car-travel-gear/",
         "/guides/pet-food-storage-what-to-check-before-buying-containers/"
       ],
-      "reviewScope": "26 October2026: exact Tefal20/24cm pans and Outward Hound51006 slow feeder added after manufacturer, owner, seller, availability and recall research. Other products retain prior dates. See docs/editorial/commercial-gap-kitchen-pet-feeding-2026-10-26.md. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit. 9 November 2026: verified the Advwin 4 L bundle, matching refill listing, owner concerns, Sydney 2000 basket freight and exact account-issued link. 14 November 2026: added the PetSafe five-meal tray for measured portions later in the day, with battery, food-type and alignment limits."
+      "reviewScope": "26 October2026: exact Tefal20/24cm pans and Outward Hound51006 slow feeder added after manufacturer, owner, seller, availability and recall research. Other products retain prior dates. See docs/editorial/commercial-gap-kitchen-pet-feeding-2026-10-26.md. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit. 9 November 2026: verified the Advwin 4 L bundle, matching refill listing, owner concerns, Sydney 2000 basket freight and exact account-issued link. 14 November 2026: added the PetSafe five-meal tray for measured portions later in the day, with battery, food-type and alignment limits. Monthly pricing review 1 December 2026: removed unrenewed numeric price/delivery examples; model, fit, imagery and approved retailer destinations retained. Kitchen shortlist presentation and its intentional omission of manufacturer prices retained; dormant Breville manufacturerPrice removed."
     },
     {
       "guidePath": "/guides/pet-food-storage-what-to-check-before-buying-containers/",
@@ -2995,10 +2995,10 @@
     {
       "guidePath": "/guides/robot-lawn-mower-buying-guide-australia/",
       "title": "Robot Lawn Mowers Australia: Will One Work in Your Yard?",
-      "reviewedOn": "2026-11-20",
+      "reviewedOn": "2026-12-01",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "25cddbb296b8eec9fd4a4e30d6be900d54edec2c96f3a313a3e5625f3baaf5fe",
+      "reviewedSourceSha256": "f56aeae06d018a39ebd517d2a24d21985198389faf59c6b3104283f1dd85c068",
       "requiredProductTypes": [
         {
           "label": "Camera navigation · 800 m² mapping limit",
@@ -3021,7 +3021,7 @@
       ],
       "supportingProductIds": [],
       "contextualRoutes": [],
-      "reviewScope": "Follow-up research of unresolved 18 October candidates: exact-model manufacturer specifications, instructions, owner limitations, clean Australian retailer listings and permitted images. New additions checked 18 October; existing product review dates retained. No affiliate redirects followed. See docs/editorial/unresolved-product-research-2026-10-18.md. Feed-run follow-up on 18 October: orderable supplier-stock offers distinguished from immediate stock; visible delivery caveat added to the product card. Feed alert retained. 18 October follow-up: two-year GOAT warranty adopted on Shane's explicit five-site verification; separate battery terms not inferred. Two known feed stock flags classified as time-bounded supplier-order observations, retaining raw No values and delivery caveats. 9 November: ECOVACS direct standalone checkout checked for Brisbane 4000 alongside the existing supplier-order listing. Both retailer categories and applicable rates reviewed. 18 November: independently confirmed the GOAT supplier-order notice had cleared at The Good Guys; refreshed availability wording only. 20 November: the GOAT exact-model supplier-order notice returned; updated delivery advice after independent confirmation, with model, warranty and affiliate destinations unchanged."
+      "reviewScope": "Follow-up research of unresolved 18 October candidates: exact-model manufacturer specifications, instructions, owner limitations, clean Australian retailer listings and permitted images. New additions checked 18 October; existing product review dates retained. No affiliate redirects followed. See docs/editorial/unresolved-product-research-2026-10-18.md. Feed-run follow-up on 18 October: orderable supplier-stock offers distinguished from immediate stock; visible delivery caveat added to the product card. Feed alert retained. 18 October follow-up: two-year GOAT warranty adopted on Shane's explicit five-site verification; separate battery terms not inferred. Two known feed stock flags classified as time-bounded supplier-order observations, retaining raw No values and delivery caveats. 9 November: ECOVACS direct standalone checkout checked for Brisbane 4000 alongside the existing supplier-order listing. Both retailer categories and applicable rates reviewed. 18 November: independently confirmed the GOAT supplier-order notice had cleared at The Good Guys; refreshed availability wording only. 20 November: the GOAT exact-model supplier-order notice returned; updated delivery advice after independent confirmation, with model, warranty and affiliate destinations unchanged. Monthly pricing review 1 December 2026: removed unrenewed numeric price/delivery examples; model, fit, imagery and approved retailer destinations retained. Kitchen shortlist presentation and its intentional omission of manufacturer prices retained; dormant Breville manufacturerPrice removed."
     },
     {
       "guidePath": "/guides/robot-vacuum-buying-guide-australia/",
@@ -3177,10 +3177,10 @@
     {
       "guidePath": "/guides/small-kitchen-appliances-what-to-check-before-you-buy/",
       "title": "Small Kitchen Appliances That Earn Their Bench Space",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-01",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "b80cc5293e5cac578f5d2664a7b6536a3a0df4a4c7f7b10a73a439294fb22088",
+      "reviewedSourceSha256": "df8b6b8ae7ebfa976c2aaa9220c625d617ca1382da0f3d4ebcebace0a4a12d19",
       "requiredProductTypes": [
         {
           "label": "Air fryer — unequal dual baskets",
@@ -3237,7 +3237,7 @@
         "/guides/pantry-storage-what-to-measure-before-buying-organisers/",
         "/guides/convection-microwave-vs-air-fryer/"
       ],
-      "reviewScope": "3 November availability repair: paused the confirmed unavailable KitchenAid KSM195 B0FD93C954 offer, recorded the medium-bowl mixer gap and clarified the remaining Kenwood XL fit. Other approved options, images, retailer artwork and historical specification evidence preserved. Evidence: tmp/availability-2026-11-03/. Follow-up: restored the existing KSM195 recommendation through The Good Guys exact Porcelain White model 5KSM195PSAPL, with verified specifications, warranty, anonymous availability and approved affiliate destination. Updated colour-matched retailer image and medium/XL comparison. Amazon offer remains absent. Evidence: tmp/ksm195-good-guys-2026-11-03/. 9 November: verified the black MQ30202MBK kit, 350 mL chopper and single-item standard delivery against the existing jug-blender choice. Reviewed the Braun website programme and verified the account-issued exact destination offline. 24 November: paused the withdrawn exact KSM195 retailer destination, removed its shortlist route and recorded the medium-bowl gap. No model substitution, image changes or historical specification re-dating. Evidence: tmp/availability-2026-11-24/."
+      "reviewScope": "3 November availability repair: paused the confirmed unavailable KitchenAid KSM195 B0FD93C954 offer, recorded the medium-bowl mixer gap and clarified the remaining Kenwood XL fit. Other approved options, images, retailer artwork and historical specification evidence preserved. Evidence: tmp/availability-2026-11-03/. Follow-up: restored the existing KSM195 recommendation through The Good Guys exact Porcelain White model 5KSM195PSAPL, with verified specifications, warranty, anonymous availability and approved affiliate destination. Updated colour-matched retailer image and medium/XL comparison. Amazon offer remains absent. Evidence: tmp/ksm195-good-guys-2026-11-03/. 9 November: verified the black MQ30202MBK kit, 350 mL chopper and single-item standard delivery against the existing jug-blender choice. Reviewed the Braun website programme and verified the account-issued exact destination offline. 24 November: paused the withdrawn exact KSM195 retailer destination, removed its shortlist route and recorded the medium-bowl gap. No model substitution, image changes or historical specification re-dating. Evidence: tmp/availability-2026-11-24/. Monthly pricing review 1 December 2026: removed unrenewed numeric price/delivery examples; model, fit, imagery and approved retailer destinations retained. Kitchen shortlist presentation and its intentional omission of manufacturer prices retained; dormant Breville manufacturerPrice removed."
     },
     {
       "guidePath": "/guides/small-laundry-storage-what-to-check-before-buying-organisers/",
