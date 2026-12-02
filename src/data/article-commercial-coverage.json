@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-03",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -1010,16 +1010,15 @@
     {
       "guidePath": "/guides/fan-heater-vs-ceramic-heater/",
       "title": "Fan Heater vs Ceramic Heater: What Is the Practical Difference?",
-      "reviewedOn": "2026-10-11",
+      "reviewedOn": "2026-12-03",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "29d3fcef405ccdadd6c614c3b863ccd4b696c18c31d61186f210ad0bff0ebc5f",
+      "reviewedSourceSha256": "84c9983aa6cd155f1f583306c25d118d53d71ce6aa9d82313bb331edb82733c2",
       "requiredProductTypes": [
         {
           "label": "2000W conventional fan heater",
-          "productIds": [
-            "winter-heller-hufh2000-upright-fan-heater"
-          ]
+          "productIds": [],
+          "gapReason": "3 December 2026: Heller HUFH2000 Amazon destination returned HTTP 404 twice. Buying option paused; conventional fan-heater replacement remains an unfilled research gap."
         },
         {
           "label": "1800W compact ceramic fan heater",
@@ -1032,7 +1031,7 @@
       "contextualRoutes": [
         "/guides/oil-column-heater-vs-panel-heater/"
       ],
-      "reviewScope": "Source topic, product placement and known image coverage. Existing product review dates retained; this is not a fresh live availability check of every retailer listing."
+      "reviewScope": "3 December availability maintenance: paused the broken Heller Amazon destination, removed the two-model buying claim and recorded the conventional fan-heater gap. Existing De'Longhi option and original specification/safety research dates retained. Other Amazon stock remains unverified without an Australian delivery region."
     },
     {
       "guidePath": "/guides/fisher-paykel-precision-fit-fridge-preview/",

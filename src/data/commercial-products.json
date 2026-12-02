@@ -10983,18 +10983,18 @@
       "linkLabel": "View the Heller fan heater at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-08-24",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-08-24",
-        "destinationStatus": "reachable",
+        "checkedOn": "2026-12-03",
+        "destinationStatus": "unreachable",
         "productIdentityStatus": "verified",
-        "australianAvailabilityStatus": "in-stock",
-        "listingStatus": "baseline-recorded",
+        "australianAvailabilityStatus": "unavailable",
+        "listingStatus": "materially-changed",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "matched",
         "trackingStatus": "verified"
@@ -11070,6 +11070,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B0C6CV26LJ?tag=ahc07-22",
           "supports": "Displayed seller: Acos Ecommerce Group. Buying options and delivery terms were inspected; seller, stock and delivery can change before purchase.",
           "checkedOn": "2026-10-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "3 December 2026 exact Amazon destination check",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B0C6CV26LJ",
+          "checkedOn": "2026-12-03",
+          "supports": "The clean exact-ASIN destination returned HTTP 404 in the full catalogue sweep and an independent recheck. Buying link paused because this listing is unavailable; this does not establish manufacturer discontinuation or stock at other retailers. Evidence: tmp/availability-2026-12-03/amazon.json and amazon-material-text-rechecks.json."
         }
       ],
       "image": {
