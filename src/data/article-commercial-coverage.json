@@ -682,9 +682,12 @@
           "gapReason": "No approved exact seasonal products or verified current retailer offers. Do not assume an affiliate application is approved."
         }
       ],
-      "supportingProductIds": [],
+      "supportingProductIds": [
+        "christmas-really-useful-box-19l-clear",
+        "christmas-gift-taronga-almonds-flavoured-sampler"
+      ],
       "contextualRoutes": [],
-      "reviewScope": "Contextual internal links maintained after adding the everyday kitchen container option. No new product research on this supporting page."
+      "reviewScope": "Added previously approved gift and storage options; Christmas tree and lighting research remains open. Existing product review dates retained."
     },
     {
       "guidePath": "/guides/cleaning-product-storage-what-to-check-before-buying-cabinets-or-caddies/",

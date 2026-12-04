@@ -166,10 +166,10 @@
     },
     {
       "guidePath": "/guides/christmas-at-home-australia/",
-      "classification": "legitimately-unmonetised",
-      "reasonCode": "no-cohesive-two-product-decision",
-      "reason": "This is a broad Christmas planning guide spanning tree fit, decorations, lighting and storage. No exact product set has completed research and affiliate approval; the Balsam Hill application remains pending and its buying guide is cited only as a source.",
-      "reviewedOn": "2026-10-10"
+      "classification": "monetised-correctly",
+      "reasonCode": "verified-product-set",
+      "reason": "Previously approved exact Amazon products support Christmas gift giving and storage of small decorations. Tree and lighting products remain a research gap; live delivery is not guaranteed.",
+      "reviewedOn": "2026-12-04"
     }
   ]
 }
