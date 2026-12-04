@@ -2927,7 +2927,8 @@
       "drawbacks": [
         "The lid and steam release need clear space above the machine during pressure cooking.",
         "It does not air fry, so it will not consolidate that appliance for households wanting crisping functions.",
-        "The stated one-year replacement warranty is shorter than the cover offered with some premium alternatives."
+        "The stated one-year replacement warranty is shorter than the cover offered with some premium alternatives.",
+        "On 4 December 2026, Amazon’s anonymous listing showed dispatch in 2–5 weeks, but its delivery region was not confirmed. Check the estimate for your postcode and compare the approved Good Guys option if you need it sooner."
       ],
       "suitability": {
         "suits": [
@@ -5286,18 +5287,18 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-10-18",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-10-18",
+        "checkedOn": "2026-12-04",
         "destinationStatus": "reachable",
-        "productIdentityStatus": "verified",
+        "productIdentityStatus": "unverified",
         "australianAvailabilityStatus": "in-stock",
-        "listingStatus": "baseline-recorded",
+        "listingStatus": "materially-changed",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
@@ -5396,6 +5397,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B0C9BZPRH7?tag=ahc07-22",
           "supports": "Orderable regular-price and Prime offers displayed for the exact child variant. Availability can change with location and seller.",
           "checkedOn": "2026-10-18"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "4 December exact destination identity failure",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B0C9BZPRH7",
+          "checkedOn": "2026-12-04",
+          "supports": "The sweep returned a changed title naming UBTS01WT rather than the approved UBTS001W02. Independent anonymous recheck also found a selected ASIN differing from the requested B0C9BZPRH7. Buying option paused pending exact-model verification; no replacement identity adopted. Evidence: tmp/availability-2026-12-04/amazon.json and amazon-identity-recheck.json."
         }
       ],
       "image": {
@@ -26905,7 +26914,7 @@
       "guidePath": "/guides/mattress-sizes-australia/",
       "name": "Englander Orlando Queen Firm mattress",
       "productType": "Queen pocket-spring mattress",
-      "summary": "A 153 × 203cm queen with a 28cm profile and five-zone pocket springs. The linked variant is Queen Firm; use it as an in-store comfort shortlist after measuring your base, rather than assuming another brand’s firm rating feels the same.",
+      "summary": "A 153 × 203cm queen with a 28cm profile and five-zone pocket springs. The linked variant is Queen Firm; use it as an in-store comfort shortlist after measuring your base, rather than assuming another brand’s firm rating feels the same. On 4 December 2026, Beds n Dreams showed the Orlando Queen Firm mattress as out of stock for Queensland. Availability elsewhere and a restock date were not confirmed. Check your delivery postcode before ordering.",
       "merchant": "Beds n Dreams",
       "destinationUrl": "https://bnd.prf.hn/click/camref:1110lSAJY/destination:https%3A%2F%2Fwww.bedsndreams.com.au%2Fproducts%2Fenglander-orlando-mattress%3Fvariant%3D41363083821149",
       "linkLabel": "Check at Beds n Dreams",
@@ -27008,6 +27017,14 @@
           "sourceUrl": "https://bedbuyer.com.au/review/englander-orlando/",
           "supports": "Independent publisher reports testing Firm, Medium and Plush; corroborates five-zone pocket springs, 28cm Queen dimensions and ten-year warranty. Publisher also uses affiliate links. No medical benefit or long-term lifespan inferred; AHC has not conducted this testing.",
           "checkedOn": "2026-11-03"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "4 December Queensland availability recheck",
+          "publisher": "Beds n Dreams",
+          "sourceUrl": "https://www.bedsndreams.com.au/products/englander-orlando-mattress?variant=41363083821149",
+          "supports": "Two anonymous checks of exact Queen Firm variant 41363083821149 showed Out of Stock in Queensland. Availability in other states and a restock date were not established. Regional reader warning added; no nationwide withdrawal inferred. Evidence: tmp/availability-2026-12-04/beds-n-dreams.json and orlando-recheck.json.",
+          "checkedOn": "2026-12-04"
         }
       ]
     },
@@ -27349,7 +27366,7 @@
       "guidePath": "/guides/bedroom-essentials-for-a-more-comfortable-home/",
       "name": "Englander Orlando Queen Firm mattress",
       "productType": "Queen pocket-spring mattress",
-      "summary": "A 153 × 203cm queen with a 28cm profile and five-zone pocket springs. The linked variant is Queen Firm; use it as an in-store comfort shortlist after measuring your base, rather than assuming another brand’s firm rating feels the same.",
+      "summary": "A 153 × 203cm queen with a 28cm profile and five-zone pocket springs. The linked variant is Queen Firm; use it as an in-store comfort shortlist after measuring your base, rather than assuming another brand’s firm rating feels the same. On 4 December 2026, Beds n Dreams showed the Orlando Queen Firm mattress as out of stock for Queensland. Availability elsewhere and a restock date were not confirmed. Check your delivery postcode before ordering.",
       "merchant": "Beds n Dreams",
       "destinationUrl": "https://bnd.prf.hn/click/camref:1110lSAJY/destination:https%3A%2F%2Fwww.bedsndreams.com.au%2Fproducts%2Fenglander-orlando-mattress%3Fvariant%3D41363083821149",
       "linkLabel": "Check at Beds n Dreams",
@@ -27452,6 +27469,14 @@
           "sourceUrl": "https://bedbuyer.com.au/review/englander-orlando/",
           "supports": "Independent publisher reports testing Firm, Medium and Plush; corroborates five-zone pocket springs, 28cm Queen dimensions and ten-year warranty. Publisher also uses affiliate links. No medical benefit or long-term lifespan inferred; AHC has not conducted this testing.",
           "checkedOn": "2026-11-03"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "4 December Queensland availability recheck",
+          "publisher": "Beds n Dreams",
+          "sourceUrl": "https://www.bedsndreams.com.au/products/englander-orlando-mattress?variant=41363083821149",
+          "supports": "Two anonymous checks of exact Queen Firm variant 41363083821149 showed Out of Stock in Queensland. Availability in other states and a restock date were not established. Regional reader warning added; no nationwide withdrawal inferred. Evidence: tmp/availability-2026-12-04/beds-n-dreams.json and orlando-recheck.json.",
+          "checkedOn": "2026-12-04"
         }
       ]
     },
@@ -29301,18 +29326,18 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-10-18",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-10-18",
+        "checkedOn": "2026-12-04",
         "destinationStatus": "reachable",
-        "productIdentityStatus": "verified",
+        "productIdentityStatus": "unverified",
         "australianAvailabilityStatus": "in-stock",
-        "listingStatus": "baseline-recorded",
+        "listingStatus": "materially-changed",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
@@ -29411,6 +29436,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B0C9BZPRH7?tag=ahc07-22",
           "supports": "Orderable regular-price and Prime offers displayed for the exact child variant. Availability can change with location and seller.",
           "checkedOn": "2026-10-18"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "4 December exact destination identity failure",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B0C9BZPRH7",
+          "checkedOn": "2026-12-04",
+          "supports": "The sweep returned a changed title naming UBTS01WT rather than the approved UBTS001W02. Independent anonymous recheck also found a selected ASIN differing from the requested B0C9BZPRH7. Buying option paused pending exact-model verification; no replacement identity adopted. Evidence: tmp/availability-2026-12-04/amazon.json and amazon-identity-recheck.json."
         }
       ],
       "image": {
@@ -30499,12 +30532,12 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-08-22",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
         "checkedOn": "2026-08-22",
         "destinationStatus": "reachable",

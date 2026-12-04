@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-04",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -332,10 +332,10 @@
     {
       "guidePath": "/guides/bathroom-storage-what-to-measure-and-check-before-you-buy/",
       "title": "Bathroom Storage That Works in Real Homes",
-      "reviewedOn": "2026-11-06",
+      "reviewedOn": "2026-12-04",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "3f0d7d70637b57a9a28cca6fe21cf60a78893bba6649b6a72aa7bad8dc0c9ccd",
+      "reviewedSourceSha256": "d7fc28f8d9fdd097aed29f416cdba57848c16c6c9f00504a565984b1566271a8",
       "requiredProductTypes": [
         {
           "label": "Freestanding daily-toiletries organiser",
@@ -352,20 +352,19 @@
         {
           "label": "Remaining storage categories",
           "productIds": [],
-          "gapReason": "Towel rails and secure storage remain unfilled. The verified shelf requires an anti-tip fixing."
+          "gapReason": "Towel rails and secure storage remain unfilled."
         },
         {
           "label": "Freestanding over-toilet shelf",
-          "productIds": [
-            "songmics-three-tier-general-bathroom"
-          ]
+          "productIds": [],
+          "gapReason": "4 December: SONGMICS destination changed model identity and selected ASIN. Buying option paused pending exact-model verification."
         }
       ],
       "supportingProductIds": [],
       "contextualRoutes": [
         "/guides/small-bathroom-storage-what-to-check-before-buying-shelves-or-caddies/"
       ],
-      "reviewScope": "25 October 2026: direct buying options added after fresh exact-model specifications, owner feedback, Australian seller/support, recall and clean availability review. See docs/editorial/commercial-gap-priorities-2026-10-25.md. Broader unsupported storage categories remain explicit gaps. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit."
+      "reviewScope": "4 December identity maintenance: paused the changed SONGMICS destination, removed its buying claim and recorded the over-toilet shelf gap. Other approved products and research dates retained."
     },
     {
       "guidePath": "/guides/bathroom-vanity-storage-what-to-sort-before-buying-organisers/",
@@ -454,10 +453,10 @@
     {
       "guidePath": "/guides/bedroom-essentials-for-a-more-comfortable-home/",
       "title": "Bedroom Essentials for a More Comfortable Home",
-      "reviewedOn": "2026-11-29",
+      "reviewedOn": "2026-12-04",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "cc32f6f099b008b3738453daa866ac51df7f847454cfee87ec0622a59cfe831b",
+      "reviewedSourceSha256": "314caf0f6acc0625a13ff715729a4e2057ded7691a9e8db39621f2c8f5181f09",
       "requiredProductTypes": [
         {
           "label": "Bedding, bedside lights and window coverings",
@@ -489,7 +488,7 @@
         "/guides/bedroom-wardrobe-organisation-what-to-sort-before-buying-storage/",
         "/guides/under-bed-storage-what-to-measure-before-you-buy/"
       ],
-      "reviewScope": "4 November: exact Beds n Dreams product variants, current Queensland order availability, dimensions, construction, two-year warranty, limited range reviews and safety/setup boundaries reviewed. Three selected products added; no universal compatibility or nationwide stock claim. See docs/editorial/beds-n-dreams-bedroom-research-2026-11-04.md. Other product dates retained. 6 November: verified Onebed Essential Queen, 25 cm foam mattress against this article’s use case and the current orderable offer. 29 November: added confirmed Queensland out-of-stock advice for the exact Capri Natural bedside variant; removed the stale available claim in the bedside comparison. Approved destinations, imagery, historical specifications and commission evidence retained. No nationwide availability inference. Evidence: tmp/availability-2026-11-29/."
+      "reviewScope": "4 December availability maintenance: added the independently confirmed Queensland out-of-stock warning for Orlando Queen Firm in article and product card. Other regions and restock timing unverified. Existing approved destinations, images, specifications, warranty research and full product review dates retained."
     },
     {
       "guidePath": "/guides/bedroom-lighting-and-window-coverings-what-to-compare-before-you-buy/",
@@ -671,10 +670,10 @@
     {
       "guidePath": "/guides/christmas-at-home-australia/",
       "title": "Christmas at Home: Trees, Lights and Decorating",
-      "reviewedOn": "2026-10-18",
+      "reviewedOn": "2026-12-04",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "961745b6593e9af13c6df5c80e88c98aec12a419d3255f28fee440acfd011705",
+      "reviewedSourceSha256": "e42a19ed472d7c3f0064246718191777046b4e251410b9fdb1269c56577dc7a8",
       "requiredProductTypes": [
         {
           "label": "Christmas trees and lights",
@@ -683,11 +682,10 @@
         }
       ],
       "supportingProductIds": [
-        "christmas-really-useful-box-19l-clear",
         "christmas-gift-taronga-almonds-flavoured-sampler"
       ],
       "contextualRoutes": [],
-      "reviewScope": "Added previously approved gift and storage options; Christmas tree and lighting research remains open. Existing product review dates retained."
+      "reviewScope": "4 December: retained the approved food gift; paused the new storage placement because its recall evidence date does not satisfy the existing seasonal audit. No evidence dates changed. Tree, lighting and decoration-storage research remain open."
     },
     {
       "guidePath": "/guides/cleaning-product-storage-what-to-check-before-buying-cabinets-or-caddies/",
@@ -2039,10 +2037,10 @@
     {
       "guidePath": "/guides/mattress-sizes-australia/",
       "title": "Mattress Sizes Australia: Room, Base and Buying Guide",
-      "reviewedOn": "2026-11-06",
+      "reviewedOn": "2026-12-04",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "a86098588ddd0aa5c0aa7e3e429a367de554bf9769ffe230720a346356915f87",
+      "reviewedSourceSha256": "a399a8e083f445569015f06a770e90b74705e09ec00c98b67710dc1d305531a2",
       "requiredProductTypes": [
         {
           "label": "Queen pocket-spring mattress",
@@ -2060,7 +2058,7 @@
       ],
       "supportingProductIds": [],
       "contextualRoutes": [],
-      "reviewScope": "3 November 2026: approved Beds n Dreams campaign, exact variants, dimensions, materials, warranty limitations, owner feedback, recall search and Queensland availability checked. Buying choices added without hands-on or nationwide-stock claims; older unrelated product research dates retained. See docs/editorial/beds-n-dreams-launch-2026-11-03.md. 6 November: Onebed Essential Queen, 25 cm foam mattress reviewed for this buying decision; account-issued deep link verified offline."
+      "reviewScope": "4 December availability maintenance: added the independently confirmed Queensland out-of-stock warning for Orlando Queen Firm in article and product card. Other regions and restock timing unverified. Existing approved destinations, images, specifications, warranty research and full product review dates retained."
     },
     {
       "guidePath": "/guides/nappy-change-station-checklist/",
@@ -2184,10 +2182,10 @@
     {
       "guidePath": "/guides/outdoor-entertaining-area-setup-what-to-plan-before-buying-extra-furniture-and-accessories/",
       "title": "Outdoor Entertaining That Works Between Gatherings",
-      "reviewedOn": "2026-11-06",
+      "reviewedOn": "2026-12-04",
       "intent": "editorial",
       "editorialReason": "Whole outdoor-area layout and circulation; no specific furniture recommendation.",
-      "reviewedSourceSha256": "94b3ba4cb4489488592a065207092aee9e2cf83061dbac5b568e6505278ab80f",
+      "reviewedSourceSha256": "463836e5912b0e711daa3bf446c7a2b6f698a3befe6789ffed8d6e689921ec75",
       "requiredProductTypes": [],
       "supportingProductIds": [],
       "contextualRoutes": [
@@ -2195,7 +2193,7 @@
         "/guides/outdoor-storage-for-small-australian-backyards-what-to-plan-before-buying/",
         "/guides/barbecue-area-setup-what-to-measure-before-buying-outdoor-cooking-gear/"
       ],
-      "reviewScope": "Source topic, product placement and known image coverage. Existing product review dates retained; this is not a fresh live availability check of every retailer listing. 6 November: the Plan the Flow From Kitchen to Outdoor Area section now routes to the exact reviewed Weber Baby Q1000N LPG 27111024 — Midnight Black where the reader faces that decision."
+      "reviewScope": "4 December: restored contextual routes to Christmas planning and the existing Australian-made gift guide after Christmas became commercial. No affiliate product placements added to this editorial guide."
     },
     {
       "guidePath": "/guides/outdoor-lounge-area-setup-what-to-measure-before-buying-seating/",
@@ -3120,10 +3118,10 @@
     {
       "guidePath": "/guides/small-bathroom-storage-what-to-check-before-buying-shelves-or-caddies/",
       "title": "Small Bathroom Storage That Actually Fits",
-      "reviewedOn": "2026-10-18",
+      "reviewedOn": "2026-12-04",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "0a18358ab1274723fcd934acd1fbb3a5516a2efa2f1947e6e9ded3270eb34015",
+      "reviewedSourceSha256": "17f51e6cf84192e8a57de1e717b3a861d259fd70a9579ce69406eb92cbe37c92",
       "requiredProductTypes": [
         {
           "label": "Freestanding vanity caddy",
@@ -3133,9 +3131,8 @@
         },
         {
           "label": "Freestanding over-toilet shelf",
-          "productIds": [
-            "songmics-three-tier-over-toilet-organiser"
-          ]
+          "productIds": [],
+          "gapReason": "4 December: SONGMICS destination changed model identity and selected ASIN. Buying option paused pending exact-model verification."
         },
         {
           "label": "Adhesive shower caddy",
@@ -3148,7 +3145,7 @@
       "contextualRoutes": [
         "/guides/shower-storage-what-to-check-before-buying-caddies-or-shelves/"
       ],
-      "reviewScope": "Approved 18 October commercial repair: clean destination and stock review, exact-model retailer additions where applicable, researched product/variant selection and practical comparisons. Existing unrelated product research dates retained. National retailer listing availability is not postcode-level stock assurance. No affiliate redirects opened."
+      "reviewScope": "4 December identity maintenance: paused the changed SONGMICS destination, removed its buying claim and recorded the over-toilet shelf gap. Other approved products and research dates retained."
     },
     {
       "guidePath": "/guides/small-garage-storage-what-to-check-before-buying-shelves-or-racks/",
