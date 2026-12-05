@@ -83,6 +83,28 @@ export function inspectProduct(url, {status,html}) {
   }
   const p=ld.find(n=>n['@type']==='Product'),h1=nodes.find(n=>n.name==='h1');
   result.title=clean(text(h1??{}));
+  if (new URL(url).hostname === 'au.costway.com') {
+    // This allowlisted family has one approved size: 1.8 M / CM20654.
+    // Read inert option JSON, never execute retailer scripts or use parent stock.
+    if (p?.sku !== 'CM20653CM20657' || p?.offers?.url !== url || !h1) return {...result,status:'identity-mismatch',reason:'Reviewed Costway family identity missing or changed'};
+    const marker = '"jsonConfig":';
+    const offset = html.indexOf(marker);
+    if (offset < 0) return {...result,reason:'Exact-size options missing; parent stock is insufficient'};
+    const start = html.indexOf('{', offset + marker.length);
+    let depth=0, quoted=false, escaped=false, end=-1;
+    for(let i=start; i<html.length; i++) {
+      const c=html[i];
+      if(quoted) { if(escaped) escaped=false; else if(c==='\\') escaped=true; else if(c==='"') quoted=false; }
+      else if(c==='"') quoted=true; else if(c==='{') depth++; else if(c==='}' && --depth===0) {end=i+1;break;}
+    }
+    let config;try { config=JSON.parse(html.slice(start,end)); }catch {return {...result,reason:'Exact-size options cannot be parsed'};}
+    const option=config.attributes?.['166']?.options?.find(o=>o.id==='1026');
+    if(option?.sku!=='CM20654'||option.label!=='1.8 M'||option.products?.[0]!=='274'||config.sku?.['274']!=='CM20654') return {...result,status:'identity-mismatch',reason:'Costway 1.8 M option no longer matches CM20654'};
+    result.identity='CM20654';result.region='Australian storefront; postcode not checked';
+    if(option.oos===1) return {...result,status:'unavailable',reason:'Reviewed 1.8 M option is flagged out of stock'};
+    if(option.oos!==0 || !Number.isFinite(config.optionPrices?.['274']?.finalPrice?.amount)) return {...result,reason:'Exact-size availability or price missing'};
+    return {...result,status:option.limited_stock?'low-stock':'available',availability:'1.8 M / CM20654 option orderable; select this size. Postcode delivery not verified.',reason:'Exact Australian product option and offer agree; no nationwide or Christmas delivery claim'};
+  }
   if (new URL(url).hostname === 'www.bedsndreams.com.au') {
     const expected = new URL(url);
     if (!h1 || !p?.url || !p?.name) return {...result,reason:'Primary product identity missing'};

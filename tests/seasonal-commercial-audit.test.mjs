@@ -126,3 +126,8 @@ test("the audit rejects an exclusion that contradicts live commercial data", () 
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /classified as legitimately-unmonetised but is enabled for commercial products/);
 });
+
+for (const [name, change] of [
+ ['wrong CF publisher', p => {p.destinationUrl=p.destinationUrl.replace('/94708/','/99999/');}],
+ ['unreviewed CF destination', p => {p.destinationUrl=p.destinationUrl.replace('au.costway.com','example.com');}]
+]) test('seasonal rejects '+name,()=>{const result=runWithCoverage(()=>{},c=>change(c.products.find(p=>p.id==='christmas-costway-cm20654-180cm')));assert.notEqual(result.status,0);assert.match(result.stderr,/canonical approved/);});

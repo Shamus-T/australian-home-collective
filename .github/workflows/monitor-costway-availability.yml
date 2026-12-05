@@ -1,0 +1,75 @@
+name: Monitor Costway Australia offer availability
+
+on:
+  schedule:
+    - cron: '35 0,4,8,12,16,20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/monitor-costway-availability.yml
+      - src/data/commercial-products.json
+      - src/lib/commission-factory-links.mjs
+      - scripts/research-url.mjs
+      - scripts/monitor-offer-availability.mjs
+      - scripts/lib/offer-availability.mjs
+      - scripts/publish-availability-alert.mjs
+      - tests/commission-factory-links.test.mjs
+      - tests/offer-availability.test.mjs
+      - tests/costway-availability.test.mjs
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monitor-costway
+  cancel-in-progress: false
+
+jobs:
+  check-pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Test approved campaigns and no-click availability checks
+        run: node --test tests/commission-factory-links.test.mjs tests/research-url.test.mjs tests/offer-availability.test.mjs tests/costway-availability.test.mjs
+      - name: Audit approved affiliate destinations offline
+        run: npm run audit:commercial
+      - name: Restore previous observations
+        uses: actions/cache/restore@v4
+        with:
+          path: .availability-monitor/costway-previous.json
+          key: costway-state-${{ github.run_id }}
+          restore-keys: costway-state-
+      - name: Check approved exact-size offers without clicks
+        run: node scripts/monitor-offer-availability.mjs --merchant="Costway Australia" --previous=.availability-monitor/costway-previous.json --output=.availability-monitor/costway.json
+      - name: Publish actionable alert or close resolved alert
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/publish-availability-alert.mjs .availability-monitor/costway.json costway
+      - name: Preserve current observations
+        if: always()
+        run: |
+          if [ -f .availability-monitor/costway.json ]; then
+            cp .availability-monitor/costway.json .availability-monitor/costway-previous.json
+          fi
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .availability-monitor/costway-previous.json
+          key: costway-state-${{ github.run_id }}
+      - name: Save sanitised availability evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: costway-availability
+          path: .availability-monitor/costway.json
+          if-no-files-found: error
+          retention-days: 30

@@ -5,6 +5,8 @@ import { analyseCommercialPlacement } from "./lib/analyse-commercial-placement.m
 import { loadSeasonalGuideData } from "./lib/load-seasonal-guides.mjs";
 import { editorialDate } from "../src/lib/editorial-date.mjs";
 
+import { commissionFactoryLinkError } from '../src/lib/commission-factory-links.mjs';
+
 const root = process.cwd();
 const argumentValue = (name) => {
   const prefix = `--${name}=`;
@@ -29,6 +31,7 @@ const reviewWarnings = [];
 const today = editorialDate();
 
 function approvedSeasonalDestination(product) {
+  if (product.affiliateNetwork === 'commission-factory') return commissionFactoryLinkError(product.destinationUrl, product.merchant) === null;
   if (product.affiliateNetwork === "amazon-australia") {
     return /^https:\/\/www\.amazon\.com\.au\/dp\/[A-Z0-9]{10}\?tag=ahc07-22$/.test(product.destinationUrl ?? "");
   }
@@ -261,7 +264,7 @@ for (const guidePath of seasonalPaths) {
 
     for (const product of approvedProducts) {
       if (!approvedSeasonalDestination(product)) {
-        addError(`${product.id} must use a canonical approved Amazon or Good Guys affiliate destination.`);
+        addError(`${product.id} must use a canonical approved affiliate destination.`);
       }
       const validation = product.affiliateValidation ?? {};
       const reviewDate = product.lastReviewedOn;

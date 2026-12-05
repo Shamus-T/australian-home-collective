@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-05",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -670,22 +670,36 @@
     {
       "guidePath": "/guides/christmas-at-home-australia/",
       "title": "Christmas at Home: Trees, Lights and Decorating",
-      "reviewedOn": "2026-12-04",
+      "reviewedOn": "2026-12-05",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "e42a19ed472d7c3f0064246718191777046b4e251410b9fdb1269c56577dc7a8",
+      "reviewedSourceSha256": "034adc0e6f7f77e77689d77c6aaca15e5566214756618d1732de64f633c6bc97",
       "requiredProductTypes": [
         {
-          "label": "Christmas trees and lights",
+          "label": "Narrow unlit Christmas tree",
+          "productIds": [
+            "christmas-costway-cm20654-180cm"
+          ],
+          "gapReason": null
+        },
+        {
+          "label": "Outdoor decorative lights",
+          "productIds": [
+            "christmas-nanoleaf-nf084k05-20slo-15m"
+          ],
+          "gapReason": null
+        },
+        {
+          "label": "Other tree shapes, indoor light strings and decoration storage",
           "productIds": [],
-          "gapReason": "No approved exact seasonal products or verified current retailer offers. Do not assume an affiliate application is approved."
+          "gapReason": "Full-size/pre-lit/tabletop alternatives and indoor light strings are not cleared. Storage box dimensions and recall search refreshed, but Australian offer/seller remain unverified. LivingStyles current stock is blocked; generic storage bag evidence is insufficient."
         }
       ],
       "supportingProductIds": [
         "christmas-gift-taronga-almonds-flavoured-sampler"
       ],
       "contextualRoutes": [],
-      "reviewScope": "4 December: retained the approved food gift; paused the new storage placement because its recall evidence date does not satisfy the existing seasonal audit. No evidence dates changed. Tree, lighting and decoration-storage research remain open."
+      "reviewScope": "5 December: exact Costway CM20654 1.8 m tree and Nanoleaf NF084K05-20SLO 15 m kit reviewed and added with account-approved links. Storage remains paused with current limitations. See docs/editorial/christmas-products-2026-12-05.md."
     },
     {
       "guidePath": "/guides/cleaning-product-storage-what-to-check-before-buying-cabinets-or-caddies/",

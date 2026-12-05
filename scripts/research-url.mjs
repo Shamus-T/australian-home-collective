@@ -34,6 +34,7 @@ export function researchUrl(input, depth = 0) {
     if (variants.length > 1 || (variants.length && !/^\d+$/.test(variants[0]))) throw new Error('Ambiguous Beds n Dreams variant.');
     return `https://www.bedsndreams.com.au${url.pathname.replace(/\/$/, '')}${variants.length ? '?variant=' + variants[0] : ''}`;
   }
+  if (url.href === 'https://au.costway.com/1-8-2-1-2-4-2-7m-artificial-pencil-christmas-tree-with-220-400-700-1200-1500-lush-branch-tips.html') return url.href;
   throw new Error('Unsupported research host. Obtain and inspect a direct manufacturer/retailer product URL; do not resolve a tracking or short link.');
 }
 

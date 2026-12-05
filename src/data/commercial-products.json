@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-04",
+  "updatedOn": "2026-12-05",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -30539,10 +30539,10 @@
       "lastReviewedOn": "2026-08-22",
       "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-08-22",
+        "checkedOn": "2026-12-05",
         "destinationStatus": "reachable",
         "productIdentityStatus": "verified",
-        "australianAvailabilityStatus": "in-stock",
+        "australianAvailabilityStatus": "unknown",
         "listingStatus": "unchanged",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "not-applicable",
@@ -30618,6 +30618,30 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B000YXLJ7G?tag=ahc07-22",
           "supports": "Displayed seller: MplusL. Buying options and delivery terms were inspected; seller, stock and delivery can change before purchase.",
           "checkedOn": "2026-10-07"
+        },
+        {
+          "sourceType": "manufacturer-specification",
+          "title": "Current internal and external box dimensions",
+          "publisher": "Really Useful Products",
+          "sourceUrl": "https://reallyusefulproducts.co.uk/uk/html/onlineshop/rub/b19_0litre.php",
+          "supports": "External 395 x 255 x 290 mm including handles/lid; internal minimum 315 x 205 x 270 mm. Small protected decorations only; not a tree or wreath box.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Current offer remains unverified",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B000YXLJ7G",
+          "supports": "Fresh exact-ASIN page says In stock but no recognised Australian delivery region is displayed. This does not establish current Australian orderability or seller fulfilment; Christmas placement remains paused.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "regulator-recall-check",
+          "title": "Really Useful Box recall search",
+          "publisher": "ACCC Product Safety",
+          "sourceUrl": "https://www.productsafety.gov.au/recalls",
+          "supports": "Targeted indexed search for Really Useful Box on 5 December found no matching recall. This limited check does not restore the unresolved Australian offer or change the previous full-review date.",
+          "checkedOn": "2026-12-05"
         }
       ],
       "image": {
@@ -30732,6 +30756,260 @@
           "checkedOn": "2026-10-07"
         }
       ]
+    },
+    {
+      "guidePath": "/guides/christmas-at-home-australia/",
+      "affiliate": true,
+      "editorialStatus": "approved",
+      "researchOutcome": "research-supported",
+      "evidenceConfidence": "moderate",
+      "recallSafetyStatus": "clear",
+      "lastReviewedOn": "2026-12-05",
+      "approvedForAffiliateUse": true,
+      "testingStatus": "research-only",
+      "testingNotes": "",
+      "affiliateValidation": {
+        "checkedOn": "2026-12-05",
+        "destinationStatus": "reachable",
+        "productIdentityStatus": "verified",
+        "australianAvailabilityStatus": "available-to-order",
+        "listingStatus": "baseline-recorded",
+        "specificationsStatus": "matched",
+        "safetyComplianceStatus": "not-applicable",
+        "trackingStatus": "verified"
+      },
+      "id": "christmas-costway-cm20654-180cm",
+      "name": "Costway 1.8 m Unlit Pencil Tree (CM20654)",
+      "productType": "Narrow unlit artificial Christmas tree",
+      "summary": "A 180 cm tall, 58 cm wide indoor tree with a folding metal stand. Select 1.8 M on Costway: the shared listing opens on another size. Lights and ornaments are not included.",
+      "merchant": "Costway Australia",
+      "destinationUrl": "https://t.cfjump.com/94708/t/84326?Url=https%3a%2f%2fau.costway.com%2f1-8-2-1-2-4-2-7m-artificial-pencil-christmas-tree-with-220-400-700-1200-1500-lush-branch-tips.html",
+      "linkLabel": "Choose 1.8 M at Costway Australia",
+      "drawbacks": [
+        "PVC foliage needs shaping; this is a narrow budget tree, not a full-width or premium moulded-needle tree.",
+        "Family-level owner feedback includes detached branches and lightweight stands, especially on taller sizes. Inspect the supplied stand and branches before decorating; keep the tree clear of busy routes, children and pets.",
+        "The shared retailer page defaults to 1.5 M: select 1.8 M / CM20654. Packed dimensions and postcode-specific delivery were not confirmed; check these before ordering.",
+        "Costway lists a one-year limited warranty and conditions/fees for change-of-mind returns. Retain the carton and check the current return terms."
+      ],
+      "suitability": {
+        "suits": [
+          "an indoor corner with at least 58 cm for the branches, extra space for ornaments and an unobstructed walkway",
+          "households that already own suitable lights or prefer to replace lighting separately"
+        ],
+        "mayNotSuit": [
+          "a full, broad tree display or a location where children or pets can pull or bump the tree",
+          "outdoor use, an unmeasured storage shelf or a purchase dependent on guaranteed Christmas delivery"
+        ]
+      },
+      "sourceRecords": [
+        {
+          "sourceType": "manufacturer-specification",
+          "title": "CM20654 size and construction",
+          "publisher": "Costway Australia",
+          "sourceUrl": "https://au.costway.com/1-8-2-1-2-4-2-7m-artificial-pencil-christmas-tree-with-220-400-700-1200-1500-lush-branch-tips.html",
+          "supports": "Exact 1.8 M option maps to CM20654, 400 tips, 58 cm tree width, 40 cm stand diameter, two sections and 2.5 kg stated net weight. Assessment excludes unsupported flame-retardant/allergen claims and other sizes.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "owner-feedback",
+          "title": "Pencil tree family owner feedback",
+          "publisher": "Costway Australia",
+          "sourceUrl": "https://au.costway.com/1-8-2-1-2-4-2-7m-artificial-pencil-christmas-tree-with-220-400-700-1200-1500-lush-branch-tips.html",
+          "supports": "Reviewed favourable small-space/appearance feedback and reports of loose branches, shaping effort and lightweight stands. Reviews span sizes and countries; they do not establish the failure rate or exact 1.8 m durability.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "manufacturer-warranty",
+          "title": "Costway care warranty",
+          "publisher": "Costway Australia",
+          "sourceUrl": "https://au.costway.com/guarantee",
+          "supports": "One-year limited warranty from purchase, with exclusions for abuse, accidental damage and unauthorised repairs.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Fresh Australian exact-size offer",
+          "publisher": "Costway Australia",
+          "sourceUrl": "https://au.costway.com/1-8-2-1-2-4-2-7m-artificial-pencil-christmas-tree-with-220-400-700-1200-1500-lush-branch-tips.html",
+          "supports": "5 December anonymous direct HTML identifies 1.8 M option 1026, child 274, SKU CM20654 and oos=0, with an AUD offer. Australian storefront shipping policy serves Australian addresses; postcode delivery and arrival date are not verified.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Costway direct sale and approved tracking",
+          "publisher": "Costway Australia",
+          "sourceUrl": "https://t.cfjump.com/94708/t/84326?Url=https%3a%2f%2fau.costway.com%2f1-8-2-1-2-4-2-7m-artificial-pencil-christmas-tree-with-220-400-700-1200-1500-lush-branch-tips.html",
+          "supports": "Direct Costway Australia sale. Account 94708 shows advertiser 84326 Approved and generated this exact destination in Text Links on 5 December. URL syntax checked offline only; no tracking request or attribution test. Shipping policy excludes PO boxes and may add remote/oversize charges; no Christmas arrival promise.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian dispatch and delivery limitations",
+          "publisher": "Costway Australia",
+          "sourceUrl": "https://au.costway.com/shipping-guide",
+          "supports": "General dispatch estimate is 1–3 business days; delivery takes additional time and depends on address. Some locations incur surcharges or are not serviceable.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "manufacturer-warranty",
+          "title": "Return conditions",
+          "publisher": "Costway Australia",
+          "sourceUrl": "https://au.costway.com/return-policy",
+          "supports": "Change-of-mind returns require unused condition and original packaging within the stated 30-day window, with carrier return fees. Do not treat structured-data FreeReturn as the actual policy.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "regulator-recall-check",
+          "title": "Costway tree recall search",
+          "publisher": "ACCC Product Safety",
+          "sourceUrl": "https://www.productsafety.gov.au/recalls",
+          "supports": "Targeted indexed Product Safety search for Costway Christmas tree / CM20654 on 5 December found no matching recall. This is a search result, not safety certification. Costway recall page was also reviewed; its BB0505 nursery-centre notice is a different product.",
+          "checkedOn": "2026-12-05"
+        }
+      ],
+      "image": {
+        "src": "/images/products/costway-cm20654-640.webp",
+        "srcSet": "/images/products/costway-cm20654-320.webp 320w, /images/products/costway-cm20654-640.webp 640w",
+        "alt": "Costway CM20654 narrow green unlit tree on its metal stand; decorations not included.",
+        "width": 640,
+        "height": 640,
+        "credit": "Product image supplied by Costway.",
+        "sourceUrl": "https://au.costway.com/media/catalog/product/cache/79511d6b7e4aa00920ae8c89e61fa2be/1/-/1-8M-Green-Pencil-Christmas-Tree-with-400-PVC-Branch-Tips-and-Foldable-Sturdy-Metal-Stand-1791875540.jpg",
+        "suppliedVia": "Exact 1.8 M product gallery. Costway affiliate-program FAQ expressly permits attributed website product images for affiliate promotion: https://au.costway.com/affiliate-program",
+        "checkedOn": "2026-12-05"
+      },
+      "affiliateNetwork": "commission-factory"
+    },
+    {
+      "guidePath": "/guides/christmas-at-home-australia/",
+      "affiliate": true,
+      "editorialStatus": "approved",
+      "researchOutcome": "research-supported",
+      "evidenceConfidence": "moderate",
+      "recallSafetyStatus": "clear",
+      "lastReviewedOn": "2026-12-05",
+      "approvedForAffiliateUse": true,
+      "testingStatus": "research-only",
+      "testingNotes": "",
+      "affiliateValidation": {
+        "checkedOn": "2026-12-05",
+        "destinationStatus": "reachable",
+        "productIdentityStatus": "verified",
+        "australianAvailabilityStatus": "available-to-order",
+        "listingStatus": "baseline-recorded",
+        "specificationsStatus": "matched",
+        "safetyComplianceStatus": "matched",
+        "trackingStatus": "verified"
+      },
+      "id": "christmas-nanoleaf-nf084k05-20slo-15m",
+      "name": "Nanoleaf Outdoor String Lights 15 m Starter Kit (NF084K05-20SLO)",
+      "productType": "Outdoor decorative smart string lights",
+      "summary": "Twenty faceted bulbs over a 15 m string for patio decoration, with controller and Australian power supply. The Good Guys lists this as a supplier order: confirm the delivery estimate before buying for a fixed date.",
+      "merchant": "The Good Guys",
+      "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fnanoleaf-rgb-outdoor-string-starter-kit-15m-nf084k05-20slo",
+      "linkLabel": "Check delivery at The Good Guys",
+      "drawbacks": [
+        "This is a large-bulb patio string, not a fine indoor Christmas-tree light set. Bulbs are not individually replaceable.",
+        "String IP65 and controller IP67 ratings do not apply to the power supply, which is IP44. Keep power equipment raised and sheltered, connections sealed and all parts out of standing water.",
+        "Smart setup needs 2.4 GHz Wi-Fi; Matter integration requires a compatible controller. Independent reviews of the range reported intermittent connectivity issues.",
+        "Supplier-order timing is not a Christmas delivery guarantee. The Good Guys lists one-year warranty while Nanoleaf lists two years; confirm the applicable Australian cover before purchase."
+      ],
+      "suitability": {
+        "suits": [
+          "an outdoor entertaining area needing coloured or warm-white decorative lighting",
+          "households willing to check mounting, sheltered power and smart-home compatibility"
+        ],
+        "mayNotSuit": [
+          "a small indoor tree, replaceable-bulb requirements or dependable task lighting",
+          "any deadline before the retailer confirms delivery, or a setup with exposed power connections or standing water"
+        ]
+      },
+      "sourceRecords": [
+        {
+          "sourceType": "manufacturer-specification",
+          "title": "Australian 15 m starter specifications",
+          "publisher": "Nanoleaf",
+          "sourceUrl": "https://nanoleaf.me/en-au/products/nanoleaf-outdoor-string-lights",
+          "supports": "AU SKU NF084K05-20SLO: 15 m, 20 bulbs, 0.75 m spacing, 1100 lm, Type I plug, 24 W supply, 2.4 GHz Wi-Fi and non-replaceable bulbs. RCM/SAA are manufacturer-listed marks, not independently certified by AHC. Retailer 2200 lm figure is not used because manufacturer assigns it to the 30 m kit.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "manufacturer-warranty",
+          "title": "Manufacturer and retailer warranty discrepancy",
+          "publisher": "Nanoleaf",
+          "sourceUrl": "https://nanoleaf.me/en-au/products/nanoleaf-outdoor-string-lights",
+          "supports": "Manufacturer lists two years. Good Guys exact listing shows one year. Neither is silently substituted for the other; readers are told to confirm applicable cover.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "technical-review",
+          "title": "IP ratings and installation limits",
+          "publisher": "Nanoleaf Support",
+          "sourceUrl": "https://support.nanoleaf.me/hc/en-us/articles/33663498061204-FAQ-Product-What-is-the-IP-Rating",
+          "supports": "String IP65, controller IP67, supply IP44. Keep supply off ground/sheltered and do not submerge. Ratings are component-specific.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "independent-expert-review",
+          "title": "Outdoor String Lights review",
+          "publisher": "PCWorld",
+          "sourceUrl": "https://www.pcworld.com/article/2328276/nanoleaf-outdoor-string-lights-review.html",
+          "supports": "Review of a different-length kit provides range-level drawbacks, including connectivity concerns and ambient-light limitations; not a hands-on test of the AU 15 m package.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "independent-expert-review",
+          "title": "Outdoor String Lights review",
+          "publisher": "MacRumors",
+          "sourceUrl": "https://www.macrumors.com/review/nanolear-outdoor-string-lights/",
+          "supports": "Positive aesthetic assessment alongside intermittent HomeKit/Matter connectivity problems. Older firmware and regional package limit transfer to this exact kit.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Exact Australian starter kit offer",
+          "publisher": "The Good Guys",
+          "sourceUrl": "https://www.thegoodguys.com.au/nanoleaf-rgb-outdoor-string-starter-kit-15m-nf084k05-20slo",
+          "supports": "Fresh 5 December clean HTML: NF084K05-20SLO, SKU 50089737, GTIN 4897105338369, supplier-order on purchase. Confirm postcode and estimated arrival; this is not warehouse-stock or nationwide-delivery verification.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Approved Good Guys destination",
+          "publisher": "The Good Guys",
+          "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fnanoleaf-rgb-outdoor-string-starter-kit-15m-nf084k05-20slo",
+          "supports": "Exact Australian retail starter kit identified from clean direct HTML. Existing approved Partnerize camref 1100l6vaUc and creative 1011l64579 validated offline; no affiliate redirect requested. Available to order from supplier; delivery estimate not confirmed.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "regulator-recall-check",
+          "title": "Nanoleaf recall search",
+          "publisher": "ACCC Product Safety",
+          "sourceUrl": "https://www.productsafety.gov.au/recalls",
+          "supports": "Targeted indexed Product Safety search for Nanoleaf on 5 December found no matching recall. This is not a certification or a guarantee that no recall exists.",
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "sourceType": "owner-feedback",
+          "title": "Outdoor string light owner reports",
+          "publisher": "Reddit r/Nanoleaf",
+          "sourceUrl": "https://www.reddit.com/r/Nanoleaf/comments/1dtblqa/outdoor_string_lights_not_all_bulbs_working/",
+          "supports": "Self-selected owners report partial bulb operation and support difficulties. Thread includes different products and regions; only outdoor-string observations inform limitations, not a failure-rate claim or proof about this Australian kit.",
+          "checkedOn": "2026-12-05"
+        }
+      ],
+      "image": {
+        "src": "/images/products/nanoleaf-nf084k05-20slo-640.webp",
+        "srcSet": "/images/products/nanoleaf-nf084k05-20slo-320.webp 320w, /images/products/nanoleaf-nf084k05-20slo-640.webp 640w",
+        "alt": "Nanoleaf Outdoor String Lights starter kit with coloured faceted bulbs.",
+        "width": 640,
+        "height": 412,
+        "credit": "Product image supplied by The Good Guys.",
+        "sourceUrl": "https://cdn.shopify.com/s/files/1/0641/9388/8321/files/50089737_909734.png?v=1776229453",
+        "suppliedVia": "https://www.thegoodguys.com.au/nanoleaf-rgb-outdoor-string-starter-kit-15m-nf084k05-20slo",
+        "checkedOn": "2026-12-05"
+      },
+      "affiliateNetwork": "partnerize"
     }
   ]
 }

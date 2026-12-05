@@ -3,6 +3,7 @@ export const commissionFactoryPublisher = '94708';
 // Account-issued routes only. URL validation does not grant editorial approval.
 // Placement approval is enforced separately by the commercial registry and audit.
 const placements = new Map([
+  ['84326', { merchant: 'Costway Australia', destinations: ["https://au.costway.com/1-8-2-1-2-4-2-7m-artificial-pencil-christmas-tree-with-220-400-700-1200-1500-lush-branch-tips.html"] }],
   ['92275', {
     merchant: 'Kurgo',
     destinations: ['https://kurgo.com.au/products/wander-bench-seat-cover-black'],
