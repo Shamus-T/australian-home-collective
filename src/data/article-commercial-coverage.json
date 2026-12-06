@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-07",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -36,16 +36,15 @@
     {
       "guidePath": "/guides/air-conditioner-dry-mode-humidity/",
       "title": "Air Conditioner Dry Mode & Humidity: What It Does and When to Use It",
-      "reviewedOn": "2026-10-18",
+      "reviewedOn": "2026-12-07",
       "intent": "buying",
       "editorialReason": null,
       "reviewedSourceSha256": "da27665d036e514da19773f1c51bd05673f3031dbe5b4b56a4f06bb4f1c54a34",
       "requiredProductTypes": [
         {
           "label": "Dedicated compressor dehumidifier for smaller rooms",
-          "productIds": [
-            "dry-mode-breville-smart-dry-connect-lad208"
-          ]
+          "productIds": [],
+          "gapReason": "Paused the previously researched buying options because current commission eligibility for their exact listings is not verified."
         }
       ],
       "supportingProductIds": [
@@ -730,7 +729,7 @@
     {
       "guidePath": "/guides/coffee-machine-types-australia/",
       "title": "Coffee Machine Types Australia: Manual, Automatic, Pod and Filter",
-      "reviewedOn": "2026-10-18",
+      "reviewedOn": "2026-12-07",
       "intent": "buying",
       "editorialReason": null,
       "reviewedSourceSha256": "8968e419e611bf9c8e4b913b071294c0ab5ad0541d5079ad02739c4ab81cd8cf",
@@ -749,9 +748,8 @@
         },
         {
           "label": "Fully automatic machine with removable milk container",
-          "productIds": [
-            "philips-5500-lattego-ep5541-20"
-          ]
+          "productIds": [],
+          "gapReason": "Paused the previously researched buying options because current commission eligibility for their exact listings is not verified."
         },
         {
           "label": "Original capsule coffee machine",
@@ -3009,10 +3007,10 @@
     {
       "guidePath": "/guides/robot-lawn-mower-buying-guide-australia/",
       "title": "Robot Lawn Mowers Australia: Will One Work in Your Yard?",
-      "reviewedOn": "2026-12-01",
+      "reviewedOn": "2026-12-07",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "f56aeae06d018a39ebd517d2a24d21985198389faf59c6b3104283f1dd85c068",
+      "reviewedSourceSha256": "4b3d210cadf6918060f855390b1a451badab01562f8708aa24c9c8a44ce368c9",
       "requiredProductTypes": [
         {
           "label": "Camera navigation · 800 m² mapping limit",
@@ -3028,9 +3026,8 @@
         },
         {
           "label": "RTK navigation — 600 m² stated working capacity",
-          "productIds": [
-            "tgg-mower-rtk-robot-lawn-mower-buying-guide-australia"
-          ]
+          "productIds": [],
+          "gapReason": "Paused the previously researched buying options because current commission eligibility for their exact listings is not verified."
         }
       ],
       "supportingProductIds": [],
@@ -3190,16 +3187,15 @@
     {
       "guidePath": "/guides/small-kitchen-appliances-what-to-check-before-you-buy/",
       "title": "Small Kitchen Appliances That Earn Their Bench Space",
-      "reviewedOn": "2026-12-01",
+      "reviewedOn": "2026-12-07",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "df8b6b8ae7ebfa976c2aaa9220c625d617ca1382da0f3d4ebcebace0a4a12d19",
+      "reviewedSourceSha256": "4d5bbcbe52fe146f0638299e7417675873ed9e59ac5d3370ee467fe3e641758c",
       "requiredProductTypes": [
         {
           "label": "Air fryer — unequal dual baskets",
-          "productIds": [
-            "philips-3000-series-dual-basket-airfryer-na352-00"
-          ]
+          "productIds": [],
+          "gapReason": "Paused the previously researched buying options because current commission eligibility for their exact listings is not verified."
         },
         {
           "label": "Stand mixer — regular home baking",
@@ -3232,9 +3228,8 @@
         },
         {
           "label": "Multi-cooker — pressure and slow cooking",
-          "productIds": [
-            "breville-fast-slow-go-bpr680bss"
-          ]
+          "productIds": [],
+          "gapReason": "Paused the previously researched buying options because current commission eligibility for their exact listings is not verified."
         },
         {
           "label": "Larger batch pressure and slow cooker (without air frying)",

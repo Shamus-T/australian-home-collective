@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-07",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -1608,12 +1608,12 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-08-17",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
         "checkedOn": "2026-08-17",
         "destinationStatus": "reachable",
@@ -1717,67 +1717,7 @@
         "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d50493d4_a662_4c98_a9df158e833d238b?$png$&wid=1200&hei=630",
         "suppliedVia": "Manufacturer product page: https://www.philips.com.au/c-p/EP5541_20/series-5500-fully-automatic-espresso-machine",
         "checkedOn": "2026-10-10"
-      },
-      "commission": {
-        "ratePercent": 10,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://affiliate-program.amazon.com.au/help/node/topic/GRXPHT8U84RAYDXZ",
-        "applicability": "Amazon AU standard schedule checked 6 November 2026. The exact Australian listing for Philips 5500 LatteGo EP5541/20 is classified under Kitchen & Dining. The applicable standard category rate is 10% of qualifying revenue. Actual commission depends on Amazon attribution and eligibility."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "The Good Guys",
-          "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fphilips-5500-series-lattego-fully-automatic-espresso-machine-ep554120",
-          "linkLabel": "View at The Good Guys",
-          "affiliate": true,
-          "affiliateNetwork": "partnerize",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-10-18",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 2.5,
-            "checkedOn": "2026-11-06",
-            "validUntil": "2026-12-05",
-            "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-            "applicability": "Signed-in Good Guys Australia campaign 1101l4116 checked 6 November 2026. The active Small Kitchen Appliances rate is 2.5% for Philips 5500 LatteGo EP5541/20. The listed brand, product and supplier-shipped exclusions do not cover this model. Online purchase conditions apply. The expiry is the editorial review deadline."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "manufacturer-specification",
-              "title": "Philips 5500 LatteGo EP5541/20",
-              "publisher": "Philips",
-              "sourceUrl": "https://www.philips.com.au/c-p/EP5541_20/series-5500-fully-automatic-espresso-machine",
-              "supports": "Exact Australian model and configuration cross-checked with the new retailer listing. EP5541/20 matches the existing Philips 5500 LatteGo. Add Good Guys to the existing model rather than adding a near-duplicate coffee recommendation.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Exact-model Good Guys offer",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fphilips-5500-series-lattego-fully-automatic-espresso-machine-ep554120",
-              "supports": "Clean listing identifies EP5541/20; sold by The Good Guys, with InStock structured offer and Australian ordering controls. Check postcode-specific fulfilment before purchase. Tracking structure verified offline only.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian retailer availability",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://www.thegoodguys.com.au/philips-5500-series-lattego-fully-automatic-espresso-machine-ep554120",
-              "supports": "Exact model listed as InStock with Australian delivery/pickup options; national listing evidence, not postcode-level stock assurance.",
-              "checkedOn": "2026-10-18"
-            }
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "philips-3000-series-dual-basket-airfryer-na352-00",
@@ -1790,12 +1730,12 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-08-17",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
         "checkedOn": "2026-08-17",
         "destinationStatus": "reachable",
@@ -1899,67 +1839,7 @@
         "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f3adf0fd_facf_44f4_9a4dc22cb87b7426?$png$&wid=1200&hei=630",
         "suppliedVia": "Manufacturer product page: https://www.philips.com.au/c-p/NA352_00/3000-series-dual-basket-airfryer",
         "checkedOn": "2026-10-10"
-      },
-      "commission": {
-        "ratePercent": 10,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://affiliate-program.amazon.com.au/help/node/topic/GRXPHT8U84RAYDXZ",
-        "applicability": "Amazon AU standard schedule checked 6 November 2026. The exact Australian listing for Philips 3000 Series Dual Basket Airfryer NA352/00 is classified under Home. The applicable standard category rate is 10% of qualifying revenue. Actual commission depends on Amazon attribution and eligibility."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "The Good Guys",
-          "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fphilips-series-3000-dual-basket-airfryer-xxl-blackcopper-na35200",
-          "linkLabel": "View at The Good Guys",
-          "affiliate": true,
-          "affiliateNetwork": "partnerize",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-10-18",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 2.5,
-            "checkedOn": "2026-11-06",
-            "validUntil": "2026-12-05",
-            "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-            "applicability": "Signed-in Good Guys Australia campaign 1101l4116 checked 6 November 2026. The active Small Kitchen Appliances rate is 2.5% for Philips 3000 Series Dual Basket Airfryer NA352/00. The listed brand, product and supplier-shipped exclusions do not cover this model. Online purchase conditions apply. The expiry is the editorial review deadline."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "manufacturer-specification",
-              "title": "Philips 3000 Series Dual Basket Airfryer NA352/00",
-              "publisher": "Philips",
-              "sourceUrl": "https://www.philips.com.au/c-p/NA352_00/3000-series-dual-basket-airfryer",
-              "supports": "Exact Australian model and configuration cross-checked with the new retailer listing. Same Philips NA352/00 dual-basket air fryer. Add the retailer without duplicating the product. Also a useful standalone comparator to the combination microwave if measured bench space is explained.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Exact-model Good Guys offer",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fphilips-series-3000-dual-basket-airfryer-xxl-blackcopper-na35200",
-              "supports": "Clean listing identifies NA352/00; sold by The Good Guys, with InStock structured offer and Australian ordering controls. Check postcode-specific fulfilment before purchase. Tracking structure verified offline only.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian retailer availability",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://www.thegoodguys.com.au/philips-series-3000-dual-basket-airfryer-xxl-blackcopper-na35200",
-              "supports": "Exact model listed as InStock with Australian delivery/pickup options; national listing evidence, not postcode-level stock assurance.",
-              "checkedOn": "2026-10-18"
-            }
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "ninja-foodi-max-xxxl-dual-zone-air-fryer-af400anz",
@@ -2281,19 +2161,19 @@
       "name": "Kenwood Titanium Chef Baker XL KVL85.004BK",
       "productType": "Stand mixer — large-batch baking",
       "summary": "A 1200 W XL stand mixer with 7 L and 5 L bowls plus built-in weighing for frequent bread, cake and multi-stage baking in larger quantities.",
-      "merchant": "Amazon Australia",
-      "destinationUrl": "https://www.amazon.com.au/dp/B0B4BM6XVN?tag=ahc07-22",
-      "linkLabel": "View at Amazon Australia",
+      "merchant": "Kenwood",
+      "destinationUrl": "https://t.cfjump.com/94708/p/263889999",
+      "linkLabel": "Check price at Kenwood",
       "affiliate": true,
-      "affiliateNetwork": "amazon-australia",
+      "affiliateNetwork": "commission-factory",
       "editorialStatus": "approved",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
-      "lastReviewedOn": "2026-08-17",
+      "lastReviewedOn": "2026-12-07",
       "approvedForAffiliateUse": true,
       "affiliateValidation": {
-        "checkedOn": "2026-08-17",
+        "checkedOn": "2026-12-07",
         "destinationStatus": "reachable",
         "productIdentityStatus": "verified",
         "australianAvailabilityStatus": "available-to-order",
@@ -2391,6 +2271,54 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B0B4BM6XVN?tag=ahc07-22",
           "supports": "Displayed seller: Amazon AU. Buying options and delivery terms were inspected; seller, stock and delivery can change before purchase.",
           "checkedOn": "2026-10-07"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "AHC website tracking link",
+          "publisher": "Kenwood",
+          "sourceUrl": "https://t.cfjump.com/94708/p/263889999",
+          "supports": "The advertiser’s Australian Commission Factory feed pairs this publisher 94708 product link with the exact OriginalUrl and SKU. The tracking link was read offline.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian direct listing and exact variant",
+          "publisher": "Kenwood",
+          "sourceUrl": "https://www.kenwoodworld.com/en-au/p/titanium-chef-baker-titanium-chef-baker-xl-black-kvl85.004bk/KVL85.004BK.html?pid=0W20011468",
+          "supports": "The Australian product listing marked this model in stock at AUD 698.00 including GST.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Standard delivery to Brisbane City QLD 4000",
+          "publisher": "Kenwood",
+          "sourceUrl": "https://www.kenwoodworld.com/en-au/shipping-returns-policy",
+          "supports": "Standard shipping is free over AUD 100. Brisbane 4000 is within the service area. One unit at AUD 698.00 with free standard delivery totals AUD 698.00 to postcode 4000, calculated from the published policy.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "manufacturer-specification",
+          "title": "Exact Australian model and specification recheck",
+          "publisher": "Kenwood",
+          "sourceUrl": "https://www.kenwoodworld.com/en-au/p/titanium-chef-baker-titanium-chef-baker-xl-black-kvl85.004bk/KVL85.004BK.html?pid=0W20011468",
+          "supports": "Kenwood Australia matched the matte black KVL85.004BK, SKU 0W20011468, 1200 W, 11.5 kg, 7 L and 5 L bowls and in-bowl weighing.",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian manufacturer-direct orderability",
+          "publisher": "Kenwood",
+          "sourceUrl": "https://www.kenwoodworld.com/en-au/p/titanium-chef-baker-titanium-chef-baker-xl-black-kvl85.004bk/KVL85.004BK.html?pid=0W20011468",
+          "supports": "The exact Australian variant had an enabled Add to cart control, with Australian standard delivery described by the manufacturer. Reader delivery, pricing and stock may vary; no postcode-specific checkout or order was placed.",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Manufacturer-direct tracking and seller recheck",
+          "publisher": "Kenwood",
+          "sourceUrl": "https://t.cfjump.com/94708/p/263889999",
+          "supports": "The previously verified publisher product URL and exact SKU mapping from the dated Commission Factory feed were checked offline against the current clean Australian manufacturer listing. The manufacturer is the direct seller. No tracked click, cart submission or order was made. The dated commission evidence has not been renewed.",
+          "checkedOn": "2026-12-07"
         }
       ],
       "image": {
@@ -2405,116 +2333,12 @@
         "checkedOn": "2026-10-10"
       },
       "commission": {
-        "ratePercent": 10,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://affiliate-program.amazon.com.au/help/node/topic/GRXPHT8U84RAYDXZ",
-        "applicability": "Amazon AU standard schedule checked 6 November 2026. The exact Australian listing for Kenwood Titanium Chef Baker XL KVL85.004BK is classified under Home. The applicable standard category rate is 10% of qualifying revenue. Actual commission depends on Amazon attribution and eligibility."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "The Good Guys",
-          "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fkenwood-titanium-chef-baker-xl-stand-mixer-black-kvl85004bk",
-          "linkLabel": "View at The Good Guys",
-          "affiliate": true,
-          "affiliateNetwork": "partnerize",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-10-18",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 2.5,
-            "checkedOn": "2026-11-06",
-            "validUntil": "2026-12-05",
-            "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-            "applicability": "Signed-in Good Guys Australia campaign 1101l4116 checked 6 November 2026. The active Small Kitchen Appliances rate is 2.5% for Kenwood Titanium Chef Baker XL KVL85.004BK. The listed brand, product and supplier-shipped exclusions do not cover this model. Online purchase conditions apply. The expiry is the editorial review deadline."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "manufacturer-specification",
-              "title": "Kenwood Titanium Chef Baker XL KVL85.004BK",
-              "publisher": "Kenwood",
-              "sourceUrl": "https://www.kenwoodworld.com/en-au/p/titanium-chef-baker-titanium-chef-baker-xl-black-kvl85.004bk/KVL85.004BK.html?pid=0W20011468",
-              "supports": "Exact Australian model and configuration cross-checked with the new retailer listing. KVL85004BK is the retailer’s punctuation-free form of KVL85.004BK; black XL model with 7L and 5L bowls. Keep exact bundle/accessories aligned.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Exact-model Good Guys offer",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fkenwood-titanium-chef-baker-xl-stand-mixer-black-kvl85004bk",
-              "supports": "Clean listing identifies KVL85004BK; sold by The Good Guys, with InStock structured offer and Australian ordering controls. Check postcode-specific fulfilment before purchase. Tracking structure verified offline only.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian retailer availability",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://www.thegoodguys.com.au/kenwood-titanium-chef-baker-xl-stand-mixer-black-kvl85004bk",
-              "supports": "Exact model listed as InStock with Australian delivery/pickup options; national listing evidence, not postcode-level stock assurance.",
-              "checkedOn": "2026-10-18"
-            }
-          ]
-        },
-        {
-          "merchant": "Kenwood",
-          "destinationUrl": "https://t.cfjump.com/94708/p/263889999",
-          "linkLabel": "Check price at Kenwood",
-          "affiliate": true,
-          "affiliateNetwork": "commission-factory",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-11-14",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 5,
-            "checkedOn": "2026-11-14",
-            "validUntil": "2026-12-13",
-            "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/90096/CommissionRates/",
-            "applicability": "One new black KVL85.004BK, SKU 0W20011468, without a code qualifies at the default rate. Cart item value above AUD 5,000 and coupons starting 2026KW, FLASH or WELCOME pay zero. Tracking and validation are each 30 days."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "AHC website tracking link",
-              "publisher": "Kenwood",
-              "sourceUrl": "https://t.cfjump.com/94708/p/263889999",
-              "supports": "The advertiser’s Australian Commission Factory feed pairs this publisher 94708 product link with the exact OriginalUrl and SKU. The tracking link was read offline.",
-              "checkedOn": "2026-11-14"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian direct listing and exact variant",
-              "publisher": "Kenwood",
-              "sourceUrl": "https://www.kenwoodworld.com/en-au/p/titanium-chef-baker-titanium-chef-baker-xl-black-kvl85.004bk/KVL85.004BK.html?pid=0W20011468",
-              "supports": "The Australian product listing marked this model in stock at AUD 698.00 including GST.",
-              "checkedOn": "2026-11-14"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Standard delivery to Brisbane City QLD 4000",
-              "publisher": "Kenwood",
-              "sourceUrl": "https://www.kenwoodworld.com/en-au/shipping-returns-policy",
-              "supports": "Standard shipping is free over AUD 100. Brisbane 4000 is within the service area. One unit at AUD 698.00 with free standard delivery totals AUD 698.00 to postcode 4000, calculated from the published policy.",
-              "checkedOn": "2026-11-14"
-            }
-          ]
-        }
-      ]
+        "ratePercent": 5,
+        "checkedOn": "2026-11-14",
+        "validUntil": "2026-12-13",
+        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/90096/CommissionRates/",
+        "applicability": "One new black KVL85.004BK, SKU 0W20011468, without a code qualifies at the default rate. Cart item value above AUD 5,000 and coupons starting 2026KW, FLASH or WELCOME pay zero. Tracking and validation are each 30 days."
+      }
     },
     {
       "id": "braun-multiquick-3-mq30202mbk",
@@ -2906,12 +2730,12 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-08-17",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
         "checkedOn": "2026-08-17",
         "destinationStatus": "reachable",
@@ -3024,67 +2848,7 @@
         "sourceUrl": "https://assets-dam.foodthinkers.com/ZKCA55LU/at/fnkgkg8m7vb3536qtt5f8h9/BPR680_BSS_USC_Product_Front_View_01_RGB_v1.png?pdp",
         "suppliedVia": "Manufacturer product page: https://www.breville.com/en-au/product/BPR680?sku=BPR680BSS2JAN1",
         "checkedOn": "2026-10-10"
-      },
-      "commission": {
-        "ratePercent": 10,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://affiliate-program.amazon.com.au/help/node/topic/GRXPHT8U84RAYDXZ",
-        "applicability": "Amazon AU standard schedule checked 6 November 2026. The exact Australian listing for Breville the Fast Slow GO BPR680BSS is classified under Home. The applicable standard category rate is 10% of qualifying revenue. Actual commission depends on Amazon attribution and eligibility."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "The Good Guys",
-          "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fbreville-the-fast-slow-go-pressure-cooker-bpr680bss",
-          "linkLabel": "View at The Good Guys",
-          "affiliate": true,
-          "affiliateNetwork": "partnerize",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-10-18",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 2.5,
-            "checkedOn": "2026-11-06",
-            "validUntil": "2026-12-05",
-            "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-            "applicability": "Signed-in Good Guys Australia campaign 1101l4116 checked 6 November 2026. The active Small Kitchen Appliances rate is 2.5% for Breville the Fast Slow GO BPR680BSS. The listed brand, product and supplier-shipped exclusions do not cover this model. Online purchase conditions apply. The expiry is the editorial review deadline."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "manufacturer-specification",
-              "title": "Breville the Fast Slow GO BPR680BSS",
-              "publisher": "Breville",
-              "sourceUrl": "https://www.breville.com/en-au/product/BPR680?sku=BPR680BSS2JAN1",
-              "supports": "Exact Australian model and configuration cross-checked with the new retailer listing. Same Breville BPR680BSS already recommended. Add Good Guys to that card; it does not replace the missing Ninja’s larger capacity or air-fry functions.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Exact-model Good Guys offer",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fbreville-the-fast-slow-go-pressure-cooker-bpr680bss",
-              "supports": "Clean listing identifies BPR680BSS; sold by The Good Guys, with InStock structured offer and Australian ordering controls. Check postcode-specific fulfilment before purchase. Tracking structure verified offline only.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian retailer availability",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://www.thegoodguys.com.au/breville-the-fast-slow-go-pressure-cooker-bpr680bss",
-              "supports": "Exact model listed as InStock with Australian delivery/pickup options; national listing evidence, not postcode-level stock assurance.",
-              "checkedOn": "2026-10-18"
-            }
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "ninja-foodi-smartlid-multi-cooker-ol650anz",
@@ -9438,12 +9202,12 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-08-19",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
         "checkedOn": "2026-08-19",
         "destinationStatus": "reachable",
@@ -9545,67 +9309,7 @@
         "sourceUrl": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BAD208/LAD208WHT2IAN1/pdp.jpg?pdp",
         "suppliedVia": "Manufacturer product page: https://www.breville.com/en-au/product/bad208",
         "checkedOn": "2026-10-10"
-      },
-      "commission": {
-        "ratePercent": 10,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://affiliate-program.amazon.com.au/help/node/topic/GRXPHT8U84RAYDXZ",
-        "applicability": "Amazon AU standard schedule checked 6 November 2026. The exact Australian listing for Breville the Smart Dry Connect Dehumidifier LAD208WHT is classified under Home. The applicable standard category rate is 10% of qualifying revenue. Actual commission depends on Amazon attribution and eligibility."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "The Good Guys",
-          "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fbreville-the-smart-dry-dehumidifier-lad208wht",
-          "linkLabel": "View at The Good Guys",
-          "affiliate": true,
-          "affiliateNetwork": "partnerize",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-10-18",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 3.5,
-            "checkedOn": "2026-11-06",
-            "validUntil": "2026-12-05",
-            "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-            "applicability": "Signed-in Good Guys Australia campaign 1101l4116 checked 6 November 2026. The active Heating & Cooling rate is 3.5% for Breville the Smart Dry Connect Dehumidifier LAD208WHT. The listed brand, product and supplier-shipped exclusions do not cover this model. Online purchase conditions apply. The expiry is the editorial review deadline."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "manufacturer-specification",
-              "title": "Breville the Smart Dry Connect Dehumidifier LAD208WHT",
-              "publisher": "Breville",
-              "sourceUrl": "https://www.breville.com/en-au/product/bad208",
-              "supports": "Exact Australian model and configuration cross-checked with the new retailer listing. LAD208WHT matches the existing Amazon model. Add a second retailer to its existing card after offer registration; do not present a new recommendation or mould-remediation claim.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Exact-model Good Guys offer",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fbreville-the-smart-dry-dehumidifier-lad208wht",
-              "supports": "Clean listing identifies LAD208WHT; sold by The Good Guys, with InStock structured offer and Australian ordering controls. Check postcode-specific fulfilment before purchase. Tracking structure verified offline only.",
-              "checkedOn": "2026-10-18"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian retailer availability",
-              "publisher": "The Good Guys",
-              "sourceUrl": "https://www.thegoodguys.com.au/breville-the-smart-dry-dehumidifier-lad208wht",
-              "supports": "Exact model listed as InStock with Australian delivery/pickup options; national listing evidence, not postcode-level stock assurance.",
-              "checkedOn": "2026-10-18"
-            }
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "summer-temppro-tp60b-indoor-outdoor-monitor",
@@ -13011,19 +12715,19 @@
       "name": "De’Longhi Pinguino PACEM82K 2.4kW portable air conditioner",
       "productType": "Portable refrigerated air conditioner",
       "summary": "A cooling-only alternative with three fan speeds, a remote and a 24-hour timer. Its manual calls for more clearance than the Dimplex. Recent owners describe useful small-room cooling, but noise and exhaust-window fit remain significant limits.",
-      "merchant": "The Good Guys",
-      "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fdelonghi-24kw-portable-air-conditioner-pacem82k",
-      "linkLabel": "Check current price at The Good Guys",
+      "merchant": "De'Longhi",
+      "destinationUrl": "https://t.cfjump.com/94708/p/261410236",
+      "linkLabel": "Check price at De'Longhi",
       "affiliate": true,
-      "affiliateNetwork": "partnerize",
+      "affiliateNetwork": "commission-factory",
       "editorialStatus": "approved",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
-      "lastReviewedOn": "2026-10-18",
+      "lastReviewedOn": "2026-12-07",
       "approvedForAffiliateUse": true,
       "affiliateValidation": {
-        "checkedOn": "2026-10-18",
+        "checkedOn": "2026-12-07",
         "destinationStatus": "reachable",
         "productIdentityStatus": "verified",
         "australianAvailabilityStatus": "available-to-order",
@@ -13099,79 +12803,63 @@
           "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fdelonghi-24kw-portable-air-conditioner-pacem82k",
           "supports": "Approved Partnerize destination decoded offline; clean exact PACEM82K listing remains InStock and orderable on 18 October. No referral requested. Earlier 11 October tagged QA is not customer activity.",
           "checkedOn": "2026-10-18"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "AHC website tracking link",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
+          "supports": "The advertiser’s Australian Commission Factory feed pairs this publisher 94708 product link with the exact OriginalUrl and SKU. The tracking link was read offline.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian direct listing and exact variant",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "The Australian product listing marked this model in stock at AUD 849.00 including GST.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Standard delivery to Brisbane City QLD 4000",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/shipping-return-policy",
+          "supports": "Standard shipping is free over AUD 100. Brisbane 4000 is within the service area. One unit at AUD 849.00 with free standard delivery totals AUD 849.00 to postcode 4000, calculated from the published policy.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "manufacturer-specification",
+          "title": "Exact Australian model and specification recheck",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "De’Longhi Australia matched the white PACEM82K, SKU 0151457015, 2.4 kW cooling capacity and included window kit. Existing model instructions remain the source for setup and clearance.",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian manufacturer-direct orderability",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "The exact Australian variant had an enabled Add to cart control, with Australian standard delivery described by the manufacturer. Reader delivery, pricing and stock may vary; no postcode-specific checkout or order was placed.",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Manufacturer-direct tracking and seller recheck",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
+          "supports": "The previously verified publisher product URL and exact SKU mapping from the dated Commission Factory feed were checked offline against the current clean Australian manufacturer listing. The manufacturer is the direct seller. No tracked click, cart submission or order was made. The dated commission evidence has not been renewed.",
+          "checkedOn": "2026-12-07"
         }
       ],
-      "image": {
-        "src": "/images/products/delonghi-pacem82k-good-guys-640.webp",
-        "srcSet": "/images/products/delonghi-pacem82k-good-guys-320.webp 320w, /images/products/delonghi-pacem82k-good-guys-640.webp 640w, /images/products/delonghi-pacem82k-good-guys-960.webp 960w",
-        "width": 640,
-        "height": 1179,
-        "alt": "De’Longhi Pinguino PACEM82K 2.4kW portable air conditioner product view.",
-        "credit": "Product image sourced from The Good Guys website.",
-        "sourceUrl": "https://cdn.shopify.com/s/files/1/0641/9388/8321/files/50077315_787160.png?v=1776228309",
-        "suppliedVia": "Public exact-model retailer listing, not supplied directly to AHC.",
-        "checkedOn": "2026-10-18"
-      },
       "commission": {
-        "ratePercent": 3.5,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-        "applicability": "The Good Guys campaign rate table checked 6 November 2026 sets Heating & Cooling at 3.5%. PACEM82K is sold in Portable Air Conditioners and the existing approved placement passed the listed brand and supplier exclusions. Online purchase conditions apply."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "De'Longhi",
-          "destinationUrl": "https://t.cfjump.com/94708/p/261410236",
-          "linkLabel": "Check price at De'Longhi",
-          "affiliate": true,
-          "affiliateNetwork": "commission-factory",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-11-14",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 7.5,
-            "checkedOn": "2026-11-14",
-            "validUntil": "2026-12-13",
-            "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
-            "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "AHC website tracking link",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
-              "supports": "The advertiser’s Australian Commission Factory feed pairs this publisher 94708 product link with the exact OriginalUrl and SKU. The tracking link was read offline.",
-              "checkedOn": "2026-11-14"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian direct listing and exact variant",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
-              "supports": "The Australian product listing marked this model in stock at AUD 849.00 including GST.",
-              "checkedOn": "2026-11-14"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Standard delivery to Brisbane City QLD 4000",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://www.delonghi.com/en-au/shipping-return-policy",
-              "supports": "Standard shipping is free over AUD 100. Brisbane 4000 is within the service area. One unit at AUD 849.00 with free standard delivery totals AUD 849.00 to postcode 4000, calculated from the published policy.",
-              "checkedOn": "2026-11-14"
-            }
-          ]
-        }
-      ]
+        "ratePercent": 7.5,
+        "checkedOn": "2026-11-14",
+        "validUntil": "2026-12-13",
+        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
+        "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
+      }
     },
     {
       "id": "bosch-wqg24201au-good-guys",
@@ -20229,12 +19917,12 @@
       "linkLabel": "View at The Good Guys",
       "affiliate": true,
       "affiliateNetwork": "partnerize",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-10-18",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
         "checkedOn": "2026-10-18",
         "destinationStatus": "reachable",
@@ -20352,75 +20040,7 @@
         "sourceUrl": "https://cdn.shopify.com/s/files/1/0641/9388/8321/files/50099701_1082010.png?v=1785967718",
         "suppliedVia": "The Good Guys exact-model product listing: https://www.thegoodguys.com.au/ecovacs-goat-o600-rtk-robotic-lawn-mower-goat-o600-rtk",
         "checkedOn": "2026-10-18"
-      },
-      "commission": {
-        "ratePercent": 3.5,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-        "applicability": "The signed-in campaign rate table captured on 6 November showed Smart Home active at 3.5%. The exact SKU 50099701 breadcrumb checked on 9 November is Smart Home / Automatic Lawn Mowers / Robot Lawn Mowers. ECOVACS is outside the named supplier-shipped brand exclusions. Review date is an editorial deadline."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "ECOVACS",
-          "destinationUrl": "https://t.cfjump.com/94708/t/78836?Url=https%3a%2f%2fwww.ecovacs.com%2fau%2fshop%2fgoat-robotic-lawn-mower%2fgoat-o600-rtk",
-          "linkLabel": "Check price at ECOVACS",
-          "affiliate": true,
-          "approvedForAffiliateUse": true,
-          "affiliateNetwork": "commission-factory",
-          "affiliateValidation": {
-            "checkedOn": "2026-11-09",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 5,
-            "checkedOn": "2026-11-09",
-            "validUntil": "2026-12-05",
-            "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/78836/CommissionRates/",
-            "applicability": "One active 5% sale rule for all affiliates without conditions. No category or GOAT exclusions listed. AHC is approved for Content Site traffic. Review date is an editorial deadline."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "ECOVACS direct standalone mower offer",
-              "publisher": "ECOVACS",
-              "sourceUrl": "https://t.cfjump.com/94708/t/78836?Url=https%3a%2f%2fwww.ecovacs.com%2fau%2fshop%2fgoat-robotic-lawn-mower%2fgoat-o600-rtk",
-              "supports": "Commission Factory issued this exact AHC content-site product link. Publisher, advertiser and Australian standalone mower destination were checked as text.",
-              "checkedOn": "2026-11-09"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian standalone GOAT order and Brisbane delivery",
-              "publisher": "ECOVACS",
-              "sourceUrl": "https://www.ecovacs.com/au/shop/goat-robotic-lawn-mower/goat-o600-rtk",
-              "supports": "The Australian listing marked the standalone mower in stock. Checkout with Brisbane City QLD 4000 entered showed one GOAT O600 RTK at AUD1,299 and AUD0 shipping. The AUD1,399 accessory bundle is a separate selection.",
-              "checkedOn": "2026-11-09"
-            },
-            {
-              "sourceType": "manufacturer-specification",
-              "title": "GOAT O600 RTK Australian product page",
-              "publisher": "ECOVACS",
-              "sourceUrl": "https://www.ecovacs.com/au/shop/goat-robotic-lawn-mower/goat-o600-rtk",
-              "supports": "Matched standalone O600 RTK, stated 600 square metre lawn capacity and RTK positioning to the existing product assessment.",
-              "checkedOn": "2026-11-09"
-            },
-            {
-              "sourceType": "regulator-recall-check",
-              "title": "Australian product recall search",
-              "publisher": "Product Safety Australia",
-              "sourceUrl": "https://www.productsafety.gov.au/recalls",
-              "supports": "Search for ECOVACS returned no recall entries on the review date.",
-              "checkedOn": "2026-11-09"
-            }
-          ]
-        }
-      ]
+      }
     },
     {
       "id": "joseph-joseph-nest-lock-81081-kitchen-container-storage-what-to-sort-before-buying-more-containers",
@@ -21202,19 +20822,19 @@
       "name": "De’Longhi Pinguino PACEM82K 2.4kW portable air conditioner",
       "productType": "Portable refrigerated air conditioner",
       "summary": "A cooling-only portable unit with three fan speeds, a remote and a 24-hour timer. Allow at least 600mm from walls and obstacles, and check the exhaust-window fit. Owners describe useful room cooling, but noise and hose setup remain significant limits.",
-      "merchant": "The Good Guys",
-      "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fdelonghi-24kw-portable-air-conditioner-pacem82k",
-      "linkLabel": "Check current price at The Good Guys",
+      "merchant": "De'Longhi",
+      "destinationUrl": "https://t.cfjump.com/94708/p/261410236",
+      "linkLabel": "Check price at De'Longhi",
       "affiliate": true,
-      "affiliateNetwork": "partnerize",
+      "affiliateNetwork": "commission-factory",
       "editorialStatus": "approved",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
-      "lastReviewedOn": "2026-10-18",
+      "lastReviewedOn": "2026-12-07",
       "approvedForAffiliateUse": true,
       "affiliateValidation": {
-        "checkedOn": "2026-10-18",
+        "checkedOn": "2026-12-07",
         "destinationStatus": "reachable",
         "productIdentityStatus": "verified",
         "australianAvailabilityStatus": "available-to-order",
@@ -21290,79 +20910,63 @@
           "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fdelonghi-24kw-portable-air-conditioner-pacem82k",
           "supports": "Approved Partnerize destination decoded offline; clean exact PACEM82K listing remains InStock and orderable on 18 October. No referral requested. Earlier 11 October tagged QA is not customer activity.",
           "checkedOn": "2026-10-18"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "AHC website tracking link",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
+          "supports": "The advertiser’s Australian Commission Factory feed pairs this publisher 94708 product link with the exact OriginalUrl and SKU. The tracking link was read offline.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian direct listing and exact variant",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "The Australian product listing marked this model in stock at AUD 849.00 including GST.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Standard delivery to Brisbane City QLD 4000",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/shipping-return-policy",
+          "supports": "Standard shipping is free over AUD 100. Brisbane 4000 is within the service area. One unit at AUD 849.00 with free standard delivery totals AUD 849.00 to postcode 4000, calculated from the published policy.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "manufacturer-specification",
+          "title": "Exact Australian model and specification recheck",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "De’Longhi Australia matched the white PACEM82K, SKU 0151457015, 2.4 kW cooling capacity and included window kit. Existing model instructions remain the source for setup and clearance.",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian manufacturer-direct orderability",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "The exact Australian variant had an enabled Add to cart control, with Australian standard delivery described by the manufacturer. Reader delivery, pricing and stock may vary; no postcode-specific checkout or order was placed.",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Manufacturer-direct tracking and seller recheck",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
+          "supports": "The previously verified publisher product URL and exact SKU mapping from the dated Commission Factory feed were checked offline against the current clean Australian manufacturer listing. The manufacturer is the direct seller. No tracked click, cart submission or order was made. The dated commission evidence has not been renewed.",
+          "checkedOn": "2026-12-07"
         }
       ],
-      "image": {
-        "src": "/images/products/delonghi-pacem82k-good-guys-640.webp",
-        "srcSet": "/images/products/delonghi-pacem82k-good-guys-320.webp 320w, /images/products/delonghi-pacem82k-good-guys-640.webp 640w, /images/products/delonghi-pacem82k-good-guys-960.webp 960w",
-        "width": 640,
-        "height": 1179,
-        "alt": "De’Longhi Pinguino PACEM82K 2.4kW portable air conditioner product view.",
-        "credit": "Product image sourced from The Good Guys website.",
-        "sourceUrl": "https://cdn.shopify.com/s/files/1/0641/9388/8321/files/50077315_787160.png?v=1776228309",
-        "suppliedVia": "Public exact-model retailer listing, not supplied directly to AHC.",
-        "checkedOn": "2026-10-18"
-      },
       "commission": {
-        "ratePercent": 3.5,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-        "applicability": "The Good Guys campaign rate table checked 6 November 2026 sets Heating & Cooling at 3.5%. PACEM82K is sold in Portable Air Conditioners and the existing approved placement passed the listed brand and supplier exclusions. Online purchase conditions apply."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "De'Longhi",
-          "destinationUrl": "https://t.cfjump.com/94708/p/261410236",
-          "linkLabel": "Check price at De'Longhi",
-          "affiliate": true,
-          "affiliateNetwork": "commission-factory",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-11-14",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 7.5,
-            "checkedOn": "2026-11-14",
-            "validUntil": "2026-12-13",
-            "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
-            "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "AHC website tracking link",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
-              "supports": "The advertiser’s Australian Commission Factory feed pairs this publisher 94708 product link with the exact OriginalUrl and SKU. The tracking link was read offline.",
-              "checkedOn": "2026-11-14"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian direct listing and exact variant",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
-              "supports": "The Australian product listing marked this model in stock at AUD 849.00 including GST.",
-              "checkedOn": "2026-11-14"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Standard delivery to Brisbane City QLD 4000",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://www.delonghi.com/en-au/shipping-return-policy",
-              "supports": "Standard shipping is free over AUD 100. Brisbane 4000 is within the service area. One unit at AUD 849.00 with free standard delivery totals AUD 849.00 to postcode 4000, calculated from the published policy.",
-              "checkedOn": "2026-11-14"
-            }
-          ]
-        }
-      ]
+        "ratePercent": 7.5,
+        "checkedOn": "2026-11-14",
+        "validUntil": "2026-12-13",
+        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
+        "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
+      }
     },
     {
       "id": "tgg-gap-portable-evaporative-cooler-vs-refrigerated-air-conditioning",
@@ -21370,19 +20974,19 @@
       "name": "De’Longhi Pinguino PACEM82K 2.4kW portable air conditioner",
       "productType": "Portable refrigerated air conditioner",
       "summary": "A cooling-only portable unit with three fan speeds, a remote and a 24-hour timer. Allow at least 600mm from walls and obstacles, and check the exhaust-window fit. Owners describe useful room cooling, but noise and hose setup remain significant limits.",
-      "merchant": "The Good Guys",
-      "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fdelonghi-24kw-portable-air-conditioner-pacem82k",
-      "linkLabel": "Check current price at The Good Guys",
+      "merchant": "De'Longhi",
+      "destinationUrl": "https://t.cfjump.com/94708/p/261410236",
+      "linkLabel": "Check price at De'Longhi",
       "affiliate": true,
-      "affiliateNetwork": "partnerize",
+      "affiliateNetwork": "commission-factory",
       "editorialStatus": "approved",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
-      "lastReviewedOn": "2026-10-18",
+      "lastReviewedOn": "2026-12-07",
       "approvedForAffiliateUse": true,
       "affiliateValidation": {
-        "checkedOn": "2026-10-18",
+        "checkedOn": "2026-12-07",
         "destinationStatus": "reachable",
         "productIdentityStatus": "verified",
         "australianAvailabilityStatus": "available-to-order",
@@ -21458,79 +21062,63 @@
           "sourceUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fdelonghi-24kw-portable-air-conditioner-pacem82k",
           "supports": "Approved Partnerize destination decoded offline; clean exact PACEM82K listing remains InStock and orderable on 18 October. No referral requested. Earlier 11 October tagged QA is not customer activity.",
           "checkedOn": "2026-10-18"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "AHC website tracking link",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
+          "supports": "The advertiser’s Australian Commission Factory feed pairs this publisher 94708 product link with the exact OriginalUrl and SKU. The tracking link was read offline.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian direct listing and exact variant",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "The Australian product listing marked this model in stock at AUD 849.00 including GST.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Standard delivery to Brisbane City QLD 4000",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/shipping-return-policy",
+          "supports": "Standard shipping is free over AUD 100. Brisbane 4000 is within the service area. One unit at AUD 849.00 with free standard delivery totals AUD 849.00 to postcode 4000, calculated from the published policy.",
+          "checkedOn": "2026-11-14"
+        },
+        {
+          "sourceType": "manufacturer-specification",
+          "title": "Exact Australian model and specification recheck",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "De’Longhi Australia matched the white PACEM82K, SKU 0151457015, 2.4 kW cooling capacity and included window kit. Existing model instructions remain the source for setup and clearance.",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Australian manufacturer-direct orderability",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
+          "supports": "The exact Australian variant had an enabled Add to cart control, with Australian standard delivery described by the manufacturer. Reader delivery, pricing and stock may vary; no postcode-specific checkout or order was placed.",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "sourceType": "seller-fulfilment",
+          "title": "Manufacturer-direct tracking and seller recheck",
+          "publisher": "De'Longhi",
+          "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
+          "supports": "The previously verified publisher product URL and exact SKU mapping from the dated Commission Factory feed were checked offline against the current clean Australian manufacturer listing. The manufacturer is the direct seller. No tracked click, cart submission or order was made. The dated commission evidence has not been renewed.",
+          "checkedOn": "2026-12-07"
         }
       ],
-      "image": {
-        "src": "/images/products/delonghi-pacem82k-good-guys-640.webp",
-        "srcSet": "/images/products/delonghi-pacem82k-good-guys-320.webp 320w, /images/products/delonghi-pacem82k-good-guys-640.webp 640w, /images/products/delonghi-pacem82k-good-guys-960.webp 960w",
-        "width": 640,
-        "height": 1179,
-        "alt": "De’Longhi Pinguino PACEM82K 2.4kW portable air conditioner product view.",
-        "credit": "Product image sourced from The Good Guys website.",
-        "sourceUrl": "https://cdn.shopify.com/s/files/1/0641/9388/8321/files/50077315_787160.png?v=1776228309",
-        "suppliedVia": "Public exact-model retailer listing, not supplied directly to AHC.",
-        "checkedOn": "2026-10-18"
-      },
       "commission": {
-        "ratePercent": 3.5,
-        "checkedOn": "2026-11-06",
-        "validUntil": "2026-12-05",
-        "sourceUrl": "https://console.partnerize.com/campaigns/manage-campaigns/campaign-details/1101l4116",
-        "applicability": "The Good Guys campaign rate table checked 6 November 2026 sets Heating & Cooling at 3.5%. PACEM82K is sold in Portable Air Conditioners and the existing approved placement passed the listed brand and supplier exclusions. Online purchase conditions apply."
-      },
-      "additionalRetailers": [
-        {
-          "merchant": "De'Longhi",
-          "destinationUrl": "https://t.cfjump.com/94708/p/261410236",
-          "linkLabel": "Check price at De'Longhi",
-          "affiliate": true,
-          "affiliateNetwork": "commission-factory",
-          "approvedForAffiliateUse": true,
-          "affiliateValidation": {
-            "checkedOn": "2026-11-14",
-            "destinationStatus": "reachable",
-            "productIdentityStatus": "verified",
-            "australianAvailabilityStatus": "in-stock",
-            "listingStatus": "baseline-recorded",
-            "specificationsStatus": "matched",
-            "safetyComplianceStatus": "not-applicable",
-            "trackingStatus": "verified"
-          },
-          "commission": {
-            "ratePercent": 7.5,
-            "checkedOn": "2026-11-14",
-            "validUntil": "2026-12-13",
-            "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
-            "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
-          },
-          "sourceRecords": [
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "AHC website tracking link",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://t.cfjump.com/94708/p/261410236",
-              "supports": "The advertiser’s Australian Commission Factory feed pairs this publisher 94708 product link with the exact OriginalUrl and SKU. The tracking link was read offline.",
-              "checkedOn": "2026-11-14"
-            },
-            {
-              "sourceType": "australian-availability-support",
-              "title": "Australian direct listing and exact variant",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://www.delonghi.com/en-au/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacem82k/PACEM82K.html?pid=0151457015",
-              "supports": "The Australian product listing marked this model in stock at AUD 849.00 including GST.",
-              "checkedOn": "2026-11-14"
-            },
-            {
-              "sourceType": "seller-fulfilment",
-              "title": "Standard delivery to Brisbane City QLD 4000",
-              "publisher": "De'Longhi",
-              "sourceUrl": "https://www.delonghi.com/en-au/shipping-return-policy",
-              "supports": "Standard shipping is free over AUD 100. Brisbane 4000 is within the service area. One unit at AUD 849.00 with free standard delivery totals AUD 849.00 to postcode 4000, calculated from the published policy.",
-              "checkedOn": "2026-11-14"
-            }
-          ]
-        }
-      ]
+        "ratePercent": 7.5,
+        "checkedOn": "2026-11-14",
+        "validUntil": "2026-12-13",
+        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
+        "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
+      }
     },
     {
       "id": "tgg-ac-fujitsu-astg09kmtc-nxt",

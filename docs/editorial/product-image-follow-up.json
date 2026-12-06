@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-10-26",
+  "checkedOn": "2026-12-07",
   "note": "Unresolved exact-model image gaps after manufacturer-source review. Amazon photographs remain prohibited. Do not substitute other models, sizes or colours.",
   "products": [
     {
@@ -209,6 +209,18 @@
     {
       "id": "christmas-gift-taronga-almonds-flavoured-sampler",
       "reason": "Same exact eight-flavour sampler as gift-taronga-almonds-flavoured-sampler; inherited unresolved image permission/identity gap now recorded for its Christmas placement. No image added or substituted."
+    },
+    {
+      "id": "delonghi-pacem82k-good-guys",
+      "reason": "2026-12-07: Removed the Good Guys product photo when changing to the De’Longhi direct offer. Publication permission for a suitable manufacturer image is still unverified."
+    },
+    {
+      "id": "tgg-gap-portable-portable-vs-window-wall-vs-split-system-air-conditioner",
+      "reason": "2026-12-07: Removed the Good Guys product photo when changing to the De’Longhi direct offer. Publication permission for a suitable manufacturer image is still unverified."
+    },
+    {
+      "id": "tgg-gap-portable-evaporative-cooler-vs-refrigerated-air-conditioning",
+      "reason": "2026-12-07: Removed the Good Guys product photo when changing to the De’Longhi direct offer. Publication permission for a suitable manufacturer image is still unverified."
     }
   ],
   "illustrative": [
