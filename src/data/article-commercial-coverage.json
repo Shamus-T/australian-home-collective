@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-07",
+  "updatedOn": "2026-12-11",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -1067,15 +1067,14 @@
     {
       "guidePath": "/guides/fridge-dimensions-australia/",
       "title": "Fridge Dimensions Australia: What to Measure Before Buying",
-      "reviewedOn": "2026-11-07",
+      "reviewedOn": "2026-12-11",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "c6896038b5172134af57fc17ced74120c8b4b6cd13577104ddf71802a0b71d6e",
+      "reviewedSourceSha256": "41633c6a807e2e2c7b1f821c0727ae68812b04a9d50f7a8961c1b7bc94fb7077",
       "requiredProductTypes": [
         {
           "label": "Top mount fridge",
           "productIds": [
-            "westinghouse-wtm4302wd-r-good-guys",
             "westinghouse-wtm3100wl-x-good-guys"
           ]
         },
@@ -1096,7 +1095,7 @@
       "contextualRoutes": [
         "/guides/lg-fit-max-436l-fridge-first-look/"
       ],
-      "reviewScope": "1 November conversion follow-up: exact narrow-fridge and standard dishwasher research, clean retailer availability checks for all offers in these three guides, shorter chooser copy and grouped approved Bosch stack links. Existing product technical evidence retained unless explicitly refreshed. 4 November mobile buying-journey follow-up: shortened repeated pre-comparison advice, added need-led comparison jumps and retained exact-model installation limits, existing approved offers and artwork. Product selection/specifications unchanged; this is a presentation review, not a fresh stock check. See docs/editorial/mobile-buying-journey-2026-11-04.md. 6 November: mobile comparison first, labelled whole-row retailer links and internal comparison/size-chart shortcuts. Original product review dates retained. 7 November: reviewed four opening widths and exact retailer destinations; linked fit checks and offers in both directions."
+      "reviewScope": "1 November conversion follow-up: exact narrow-fridge and standard dishwasher research, clean retailer availability checks for all offers in these three guides, shorter chooser copy and grouped approved Bosch stack links. Existing product technical evidence retained unless explicitly refreshed. 4 November mobile buying-journey follow-up: shortened repeated pre-comparison advice, added need-led comparison jumps and retained exact-model installation limits, existing approved offers and artwork. Product selection/specifications unchanged; this is a presentation review, not a fresh stock check. See docs/editorial/mobile-buying-journey-2026-11-04.md. 6 November: mobile comparison first, labelled whole-row retailer links and internal comparison/size-chart shortcuts. Original product review dates retained. 7 November: reviewed four opening widths and exact retailer destinations; linked fit checks and offers in both directions. 11 December: paused WTM4302WD-R online offer after retailer changed to in-store only; kept labelled technical example, removed broken card jumps and updated comparison to three approved online options. No new model or specification claim."
     },
     {
       "guidePath": "/guides/garage-shelving-what-to-measure-before-buying-storage-units/",
@@ -1452,23 +1451,22 @@
     {
       "guidePath": "/guides/home-office-lighting-what-to-compare-before-you-buy/",
       "title": "Home Office Lighting for Screens, Calls and Paperwork",
-      "reviewedOn": "2026-10-11",
+      "reviewedOn": "2026-12-11",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "85dc084b0c724ef45727904073853229d6b2a50b92ce833db4418aefcb6ce84e",
+      "reviewedSourceSha256": "0b1a0b16c894f1d9d8005f52f8d2f48c59cf7d2e2f283c8091a9489dc455a13b",
       "requiredProductTypes": [
         {
           "label": "Rechargeable desk lamp",
-          "productIds": [
-            "magnifica-luce-cordless-desk-lamp"
-          ]
+          "productIds": [],
+          "gapReason": "11 December: prior Amazon destination selects a different ASIN/variant. Buying link paused pending suitable exact-model research."
         }
       ],
       "supportingProductIds": [],
       "contextualRoutes": [
         "/guides/home-office-cable-management-what-to-plan-before-buying-organisers/"
       ],
-      "reviewScope": "Source topic, product placement and known image coverage. Existing product review dates retained; this is not a fresh live availability check of every retailer listing."
+      "reviewScope": "Source topic, product placement and known image coverage. Existing product review dates retained; this is not a fresh live availability check of every retailer listing. 11 December: removed changed-ASIN Amazon buying option and recorded exact-model gap; no replacement or renewed technical evidence."
     },
     {
       "guidePath": "/guides/home-office-setup-ideas-small-spaces/",
@@ -2318,10 +2316,10 @@
     {
       "guidePath": "/guides/pantry-storage-ideas-australian-kitchens/",
       "title": "Pantry Storage Ideas for Australian Kitchens",
-      "reviewedOn": "2026-12-01",
+      "reviewedOn": "2026-12-11",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "e3c7bb9aac65f0bc913ad378d01fd0e9ef5c441da9cbfa0a2c9e8db1436babd7",
+      "reviewedSourceSha256": "0a8df1d54b430d6b539fa0c0601c8de1d05776ccf31c7249c3e1e6b5da4e6d09",
       "requiredProductTypes": [
         {
           "label": "11-inch pantry turntable",
@@ -2337,9 +2335,8 @@
         },
         {
           "label": "Open pantry grouping bin",
-          "productIds": [
-            "gap-pantry-storage-ideas-australian-kitchens-pantry"
-          ]
+          "productIds": [],
+          "gapReason": "11 December: prior Amazon destination selects a different ASIN/variant. Buying link paused pending suitable exact-model research."
         },
         {
           "label": "Remaining product categories",
@@ -2363,15 +2360,15 @@
       "contextualRoutes": [
         "/guides/pantry-storage-what-to-measure-before-buying-organisers/"
       ],
-      "reviewScope": "26 October 2026: small-jar organiser 85145 and/or Victorinox 5.2063.20 researched and added, with seller/warranty limits and dimension reconciliation. Other products retain prior reviews. See docs/editorial/commercial-gap-pantry-prep-2026-10-26.md. 9 November 2026: checked the HPL510 bulk rice case, lid clearance, AU supplier identity, postcode freight and exact account-issued Good Buyz link. Monthly pricing review 1 December 2026: removed unrenewed numeric price/delivery examples; model, fit, imagery and approved retailer destinations retained. Kitchen shortlist presentation and its intentional omission of manufacturer prices retained; dormant Breville manufacturerPrice removed."
+      "reviewScope": "26 October 2026: small-jar organiser 85145 and/or Victorinox 5.2063.20 researched and added, with seller/warranty limits and dimension reconciliation. Other products retain prior reviews. See docs/editorial/commercial-gap-pantry-prep-2026-10-26.md. 9 November 2026: checked the HPL510 bulk rice case, lid clearance, AU supplier identity, postcode freight and exact account-issued Good Buyz link. Monthly pricing review 1 December 2026: removed unrenewed numeric price/delivery examples; model, fit, imagery and approved retailer destinations retained. Kitchen shortlist presentation and its intentional omission of manufacturer prices retained; dormant Breville manufacturerPrice removed. 11 December: removed changed-ASIN Amazon buying option and recorded exact-model gap; no replacement or renewed technical evidence."
     },
     {
       "guidePath": "/guides/pantry-storage-what-to-measure-before-buying-organisers/",
       "title": "Pantry Organisers: What to Measure Before You Buy",
-      "reviewedOn": "2026-10-26",
+      "reviewedOn": "2026-12-11",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "6eb3d17917a10b1dcdfdb3df499a9126993a4c195ea3785a90574311a0b3183b",
+      "reviewedSourceSha256": "bc00ddbb3dece8142d79fbebbdd5fab14fd6042e61a2981435923ecf24b9d0a4",
       "requiredProductTypes": [
         {
           "label": "11-inch pantry turntable",
@@ -2404,9 +2401,8 @@
         },
         {
           "label": "Open pantry grouping bin",
-          "productIds": [
-            "gap-pantry-storage-what-to-measure-before-buying-organisers-pantry"
-          ]
+          "productIds": [],
+          "gapReason": "11 December: prior Amazon destination selects a different ASIN/variant. Buying link paused pending suitable exact-model research."
         },
         {
           "label": "Compact small-jar riser with packet drawer",
@@ -2417,7 +2413,7 @@
       ],
       "supportingProductIds": [],
       "contextualRoutes": [],
-      "reviewScope": "26 October 2026: small-jar organiser 85145 and/or Victorinox 5.2063.20 researched and added, with seller/warranty limits and dimension reconciliation. Other products retain prior reviews. See docs/editorial/commercial-gap-pantry-prep-2026-10-26.md."
+      "reviewScope": "26 October 2026: small-jar organiser 85145 and/or Victorinox 5.2063.20 researched and added, with seller/warranty limits and dimension reconciliation. Other products retain prior reviews. See docs/editorial/commercial-gap-pantry-prep-2026-10-26.md. 11 December: removed changed-ASIN Amazon buying option and recorded exact-model gap; no replacement or renewed technical evidence."
     },
     {
       "guidePath": "/guides/pet-cleaning-supplies-what-to-check-before-buying-cleaning-gear/",

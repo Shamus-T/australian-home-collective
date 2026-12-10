@@ -1,0 +1,13 @@
+# 11 December 2026 availability maintenance
+
+The Good Guys exact WTM4302WD-R page now states that the fridge is available in-store only. Its destination is also absent from the latest sanitised affiliate feed. A fresh anonymous clean-page request confirmed the exact model and the in-store restriction; no affiliate URL or cart was requested. This is loss of online ordering, not evidence of manufacturer discontinuation or stock at individual stores.
+
+Paused the existing affiliate offer and removed it from the fridge guide's active coverage. The guide retains its useful installation measurements as a clearly labelled in-store-only example, removes links to the now-absent commercial card, and describes the three retained online options accurately. The existing smaller top-mount alternative remains subject to its own capacity and fit checks. No replacement model, rate renewal or new image was added; retained affiliate destinations and retailer artwork are unchanged.
+
+The Good Guys parser now distinguishes an in-store-only purchase section from unverified access and from nationwide unavailability. Regression checks ensure that stale InStock schema cannot override the restriction, and an unrelated recommendation cannot create a false alert.
+
+Evidence is retained under `tmp/availability-2026-12-11/`: run-start and catalogue revision, preserved prior local reports, new full Amazon and Beds n Dreams sweeps, checksum-verified cloud reports and named steps, owned alerts, exact-model recheck, build/tests and publication verification. The latest inspected pre-repair Good Guys run is 48537433674; the feed step succeeded and page reconciliation failed on the WTM4302WD-R. Beds cloud run 48509001195 checked identities only. Their timestamps remain distinct from today's local stock observations.
+
+Anonymous regional observations are not nationwide stock or delivery promises. Unknown Amazon delivery regions remain unverified; they are not grounds to disable an offer. This work creates no merchant clicks and makes no commission-attribution claim.
+
+The initial Amazon sweep checked all 78 approved destinations. Two changed titles prompted separate exact-ASIN checks: B007EEE5HY now selects a different ASIN and describes an iDesign two-pack; B0CXM6X9ZJ selects a different ASIN and describes a grey lamp instead of the researched white variant. Both destinations were paused across the two pantry guides and home-office lighting guide. Their placement records now retain the open research gaps and the pages explain the removed choices. Original product images and technical review dates were preserved. The full initial report is retained, and a second fresh sweep checks the resulting 76-offer Amazon catalogue.

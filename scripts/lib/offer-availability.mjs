@@ -143,7 +143,8 @@ export function inspectProduct(url, {status,html}) {
   result.identity=String(p.model);
   const body=clean(text(parse(html.slice(h1.loc[0].start))));
   const primary=body.slice(0,12000).split(/You May Also Like|Recommended for you|Add to Compare|Zoom In/i)[0];
-  result.availability=primary.match(/.{0,40}(?:ordered from supplier on purchase|no longer available|NOT AVAILABLE|ADD TO CART).{0,100}/i)?.[0]??'';
+  result.availability=primary.match(/.{0,40}(?:available in-store only|IN-STORE ONLY|ordered from supplier on purchase|no longer available|NOT AVAILABLE|ADD TO CART).{0,100}/i)?.[0]??'';
+  if (/available in-store only|available exclusively in stores|IN-STORE ONLY/i.test(primary)) return {...result,status:'online-unavailable',reason:'Exact product is in-store only; online ordering unavailable, individual store stock unverified'};
   if (/no longer available|NOT AVAILABLE|out of stock/i.test(primary)) return {...result,status:'unavailable',reason:'Exact product purchase section says unavailable'};
   if (/ordered from supplier on purchase/i.test(primary)&&/add to cart/i.test(primary)) return {...result,status:'supplier-order',reason:'Retailer accepts supplier orders; delivery estimate required'};
   if (/add to cart/i.test(primary)&&offers.some(o=>/\/InStock$/.test(o?.availability??''))) return {...result,status:'available',reason:'Exact product offers InStock with purchase control; postcode not checked'};

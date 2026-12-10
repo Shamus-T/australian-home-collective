@@ -50,7 +50,6 @@
     "/guides/garage-wall-storage-what-to-check-before-buying-hooks-rails-or-panels/",
     "/guides/garage-tool-storage-what-to-sort-before-buying-cabinets-or-pegboards/",
     "/guides/home-office-cable-management-what-to-plan-before-buying-organisers/",
-    "/guides/home-office-lighting-what-to-compare-before-you-buy/",
     "/guides/home-office-storage-for-paperwork-tech-and-supplies-what-to-plan-before-buying/",
     "/guides/under-bed-storage-what-to-measure-before-you-buy/",
     "/guides/bedroom-wardrobe-organisation-what-to-sort-before-buying-storage/",
@@ -7075,18 +7074,18 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-08-18",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-08-18",
+        "checkedOn": "2026-12-11",
         "destinationStatus": "reachable",
-        "productIdentityStatus": "verified",
-        "australianAvailabilityStatus": "available-to-order",
-        "listingStatus": "baseline-recorded",
+        "productIdentityStatus": "mismatch",
+        "australianAvailabilityStatus": "unknown",
+        "listingStatus": "materially-changed",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
@@ -7169,6 +7168,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B0CXM6X9ZJ",
           "supports": "Exact ASIN B0CXM6X9ZJ and intended variant matched. Listing displayed: Only 1 left in stock. Availability-only observation at 2026-10-18T08:54:51.613Z; not a new specifications, recall or owner-feedback review. No affiliate link followed.",
           "checkedOn": "2026-10-18"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "11 December 2026 exact-ASIN identity check",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B0CXM6X9ZJ",
+          "checkedOn": "2026-12-11",
+          "supports": "Fresh catalogue sweep found a changed listing title. A separate clean request selected a different ASIN from the approved destination. Buying link paused; changed variant has not been researched or approved. Australian stock remains unverified because delivery context is unspecified. See tmp/availability-2026-12-11/lamp-recheck.json. Original specification and safety dates retained."
         }
       ]
     },
@@ -15897,18 +15904,18 @@
       "linkLabel": "Check current price at The Good Guys",
       "affiliate": true,
       "affiliateNetwork": "partnerize",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-10-12",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-10-12",
+        "checkedOn": "2026-12-11",
         "destinationStatus": "reachable",
         "productIdentityStatus": "verified",
-        "australianAvailabilityStatus": "available-to-order",
-        "listingStatus": "baseline-recorded",
+        "australianAvailabilityStatus": "unavailable",
+        "listingStatus": "materially-changed",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
@@ -16003,6 +16010,14 @@
           "sourceUrl": "https://www.thegoodguys.com.au/westinghouse-431l-top-mount-refrigerator-wtm4302wd-r",
           "checkedOn": "2026-10-31",
           "supports": "Clean anonymous product HTML rechecked: exact model, structured InStock and purchase control. No affiliate redirect requested, no cookies or retailer scripts used. Postcode delivery and national stock are not verified. This refresh is offer availability only; original full research review date remains."
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "11 December 2026 online ordering check",
+          "publisher": "The Good Guys",
+          "sourceUrl": "https://www.thegoodguys.com.au/westinghouse-431l-top-mount-refrigerator-wtm4302wd-r",
+          "checkedOn": "2026-12-11",
+          "supports": "Exact WTM4302WD-R page states available in-store only and available exclusively in stores; the latest feed has no matching destination. Online buying link paused. This does not establish nationwide withdrawal or individual store stock. Original technical review dates retained. Evidence: tmp/availability-2026-12-11/westinghouse-recheck.json and cloud sanitised reports."
         }
       ],
       "image": {
@@ -25109,18 +25124,18 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-10-26",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-10-26",
+        "checkedOn": "2026-12-11",
         "destinationStatus": "reachable",
-        "productIdentityStatus": "verified",
-        "australianAvailabilityStatus": "available-to-order",
-        "listingStatus": "unchanged",
+        "productIdentityStatus": "mismatch",
+        "australianAvailabilityStatus": "unknown",
+        "listingStatus": "materially-changed",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "matched",
         "trackingStatus": "verified"
@@ -25191,6 +25206,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B007EEE5HY?tag=ahc07-22",
           "supports": "Exact ASIN and approved ahc07-22 tag checked offline. The tagged destination was not requested; research used the clean canonical product URL without cookies or scripts. This does not prove merchant attribution.",
           "checkedOn": "2026-10-26"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "11 December 2026 exact-ASIN identity check",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B007EEE5HY",
+          "checkedOn": "2026-12-11",
+          "supports": "Fresh catalogue sweep found a changed listing title. A separate clean request selected a different ASIN from the approved destination. Buying link paused; changed variant has not been researched or approved. Australian stock remains unverified because delivery context is unspecified. See tmp/availability-2026-12-11/idesign-recheck.json. Original specification and safety dates retained."
         }
       ]
     },
@@ -25205,18 +25228,18 @@
       "linkLabel": "View at Amazon Australia",
       "affiliate": true,
       "affiliateNetwork": "amazon-australia",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-10-26",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-10-26",
+        "checkedOn": "2026-12-11",
         "destinationStatus": "reachable",
-        "productIdentityStatus": "verified",
-        "australianAvailabilityStatus": "available-to-order",
-        "listingStatus": "unchanged",
+        "productIdentityStatus": "mismatch",
+        "australianAvailabilityStatus": "unknown",
+        "listingStatus": "materially-changed",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "matched",
         "trackingStatus": "verified"
@@ -25287,6 +25310,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B007EEE5HY?tag=ahc07-22",
           "supports": "Exact ASIN and approved ahc07-22 tag checked offline. The tagged destination was not requested; research used the clean canonical product URL without cookies or scripts. This does not prove merchant attribution.",
           "checkedOn": "2026-10-26"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "11 December 2026 exact-ASIN identity check",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B007EEE5HY",
+          "checkedOn": "2026-12-11",
+          "supports": "Fresh catalogue sweep found a changed listing title. A separate clean request selected a different ASIN from the approved destination. Buying link paused; changed variant has not been researched or approved. Australian stock remains unverified because delivery context is unspecified. See tmp/availability-2026-12-11/idesign-recheck.json. Original specification and safety dates retained."
         }
       ]
     },

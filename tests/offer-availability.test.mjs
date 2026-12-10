@@ -77,6 +77,11 @@ test('Beds n Dreams availability fetch rejects commission redirects and preserve
  assert.equal(calls,0);assert.equal((await fetchProduct(bnd,mock)).status,302);assert.equal(calls,1);
 });
 const ggListing=body=>`<title>Exact Product</title><script type="application/ld+json">${JSON.stringify({'@type':'Product',model:'ABC',offers:{url:gg,availability:'https://schema.org/InStock'}})}</script><h1>Exact Product</h1>${body}`;
+test('Good Guys in-store-only offer overrides schema stock without claiming all stores are unavailable',()=>{
+ const result=inspectProduct(gg,{status:200,html:ggListing('Available in-store only: This product is available exclusively in stores. IN-STORE ONLY')});
+ assert.equal(result.status,'online-unavailable');assert.match(result.reason,/individual store stock unverified/);
+ assert.equal(inspectProduct(gg,{status:200,html:ggListing('ADD TO CART You May Also Like Available in-store only')}).status,'available');
+});
 test('Good Guys discontinued status overrides stale structured stock; supplier order is distinct',()=>{
  assert.equal(inspectProduct(gg,{status:200,html:ggListing('NOT AVAILABLE This product is no longer available')}).status,'unavailable');
  assert.equal(inspectProduct(gg,{status:200,html:ggListing('Ordered from supplier on purchase ADD TO CART')}).status,'supplier-order');
