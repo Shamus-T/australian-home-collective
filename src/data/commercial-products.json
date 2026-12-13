@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-07",
+  "updatedOn": "2026-12-14",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -2330,13 +2330,6 @@
         "sourceUrl": "https://dam.delonghi.com/902x902/assets/242927",
         "suppliedVia": "Manufacturer product page: https://www.kenwoodworld.com/en-au/p/titanium-chef-baker-titanium-chef-baker-xl-black-kvl85.004bk/KVL85.004BK.html?pid=0W20011468",
         "checkedOn": "2026-10-10"
-      },
-      "commission": {
-        "ratePercent": 5,
-        "checkedOn": "2026-11-14",
-        "validUntil": "2026-12-13",
-        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/90096/CommissionRates/",
-        "applicability": "One new black KVL85.004BK, SKU 0W20011468, without a code qualifies at the default rate. Cart item value above AUD 5,000 and coupons starting 2026KW, FLASH or WELCOME pay zero. Tracking and validation are each 30 days."
       }
     },
     {
@@ -12859,14 +12852,7 @@
           "supports": "The previously verified publisher product URL and exact SKU mapping from the dated Commission Factory feed were checked offline against the current clean Australian manufacturer listing. The manufacturer is the direct seller. No tracked click, cart submission or order was made. The dated commission evidence has not been renewed.",
           "checkedOn": "2026-12-07"
         }
-      ],
-      "commission": {
-        "ratePercent": 7.5,
-        "checkedOn": "2026-11-14",
-        "validUntil": "2026-12-13",
-        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
-        "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
-      }
+      ]
     },
     {
       "id": "bosch-wqg24201au-good-guys",
@@ -20974,14 +20960,7 @@
           "supports": "The previously verified publisher product URL and exact SKU mapping from the dated Commission Factory feed were checked offline against the current clean Australian manufacturer listing. The manufacturer is the direct seller. No tracked click, cart submission or order was made. The dated commission evidence has not been renewed.",
           "checkedOn": "2026-12-07"
         }
-      ],
-      "commission": {
-        "ratePercent": 7.5,
-        "checkedOn": "2026-11-14",
-        "validUntil": "2026-12-13",
-        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
-        "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
-      }
+      ]
     },
     {
       "id": "tgg-gap-portable-evaporative-cooler-vs-refrigerated-air-conditioning",
@@ -21126,14 +21105,7 @@
           "supports": "The previously verified publisher product URL and exact SKU mapping from the dated Commission Factory feed were checked offline against the current clean Australian manufacturer listing. The manufacturer is the direct seller. No tracked click, cart submission or order was made. The dated commission evidence has not been renewed.",
           "checkedOn": "2026-12-07"
         }
-      ],
-      "commission": {
-        "ratePercent": 7.5,
-        "checkedOn": "2026-11-14",
-        "validUntil": "2026-12-13",
-        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/89239/CommissionRates/",
-        "applicability": "The new PACEM82K SKU 0151457015 qualifies at the default rate for one unit without a code. Zero for carton-damaged X/x SKUs, cart item value above AUD 5,000, coupons starting 2026DL, FLASH or WELCOME, and codes TREAT150 or FOOTYDEALS. Tracking and validation are each 30 days."
-      }
+      ]
     },
     {
       "id": "tgg-ac-fujitsu-astg09kmtc-nxt",
@@ -29706,13 +29678,6 @@
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
       },
-      "commission": {
-        "ratePercent": 8,
-        "checkedOn": "2026-11-14",
-        "validUntil": "2026-12-13",
-        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/92274/CommissionRates/",
-        "applicability": "The signed-in rate table has one unconditional rule for all affiliates, including this regular PFD11-13707 feeder. Tracking and validation are each 30 days."
-      },
       "sourceRecords": [
         {
           "sourceType": "seller-fulfilment",
@@ -29832,13 +29797,6 @@
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
       },
-      "commission": {
-        "ratePercent": 8,
-        "checkedOn": "2026-11-14",
-        "validUntil": "2026-12-13",
-        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/92275/CommissionRates/",
-        "applicability": "One unconditional rate for all affiliates in the signed-in rate table. Applies to the selected item. Tracking and validation are each 30 days."
-      },
       "editorialStatus": "approved",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
@@ -29942,13 +29900,6 @@
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
       },
-      "commission": {
-        "ratePercent": 5,
-        "checkedOn": "2026-11-14",
-        "validUntil": "2026-12-13",
-        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/92695/CommissionRates/",
-        "applicability": "One unconditional rate for all affiliates in the signed-in rate table. Applies to the selected item. Tracking and validation are each 30 days."
-      },
       "editorialStatus": "approved",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
@@ -30051,13 +30002,6 @@
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
-      },
-      "commission": {
-        "ratePercent": 3,
-        "checkedOn": "2026-11-14",
-        "validUntil": "2026-12-13",
-        "sourceUrl": "https://dashboard.commissionfactory.com/Affiliate/94708/Merchants/11771/CommissionRates/",
-        "applicability": "The signed-in rate table has one unconditional 3% rule for all affiliates. Content sites are permitted. Paid search, content syndication, product and deal aggregators, media buying, display networks, mobile apps and abandonment traffic are excluded. Tracking and validation are each 30 days. The profile introduction quotes 3.5%, superseded here by the active rate table."
       },
       "editorialStatus": "approved",
       "researchOutcome": "research-supported",
