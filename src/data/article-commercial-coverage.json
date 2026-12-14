@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-15",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -2712,10 +2712,10 @@
     {
       "guidePath": "/guides/rangehood-buying-guide-australia/",
       "title": "Rangehoods in Australia: What to Measure and Check Before Buying",
-      "reviewedOn": "2026-11-11",
+      "reviewedOn": "2026-12-15",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "e2decaed1c2082fe75c4b0610b3aa5d68e655dbe738c0a935590c22b5c44403c",
+      "reviewedSourceSha256": "a353f13143a0756f0d5579bf9e1c08847a9dd0fe0c6e92717032541fb6d36f3b",
       "requiredProductTypes": [
         {
           "label": "Fixed under-cabinet",
@@ -2746,7 +2746,7 @@
       ],
       "supportingProductIds": [],
       "contextualRoutes": [],
-      "reviewScope": "Six model-specific Good Guys offers, grouped by existing installation type. Four new AU models verified on 6 November. Recheck postcode delivery, cabinet cut-outs and duct route before purchase. 11 November: supplier-order notice confirmed for WRC904SD and added to comparison and card."
+      "reviewScope": "Six model-specific Good Guys offers, grouped by existing installation type. Four new AU models verified on 6 November. Recheck postcode delivery, cabinet cut-outs and duct route before purchase. On 15 December the WRC904SD purchase area no longer indicated a supplier order. Removed the earlier advice from the comparison and card and retained the postcode delivery check."
     },
     {
       "guidePath": "/guides/reduce-draughts-before-buying-bigger-heater/",

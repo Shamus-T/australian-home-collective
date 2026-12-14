@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-15",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -18741,7 +18741,7 @@
       "guidePath": "/guides/rangehood-buying-guide-australia/",
       "name": "Westinghouse WRC904SD 90 cm wall canopy",
       "productType": "90 cm wall canopy",
-      "summary": "The canopy is 900 mm wide and projects 500 mm from the wall. The exhaust connection takes a 150 mm duct. On 11 November The Good Guys listed this model as a supplier order. Ask for a delivery estimate before booking installation.",
+      "summary": "The canopy is 900 mm wide and projects 500 mm from the wall. The exhaust connection takes a 150 mm duct. Check the delivery estimate for your postcode before booking installation.",
       "merchant": "The Good Guys",
       "destinationUrl": "https://prf.hn/click/camref:1100l6vaUc/creativeref:1011l64579/destination:https%3A%2F%2Fwww.thegoodguys.com.au%2Fwestinghouse-90cm-canopy-rangehood-stainless-steel-wrc904sd",
       "linkLabel": "View at The Good Guys",
@@ -18824,6 +18824,14 @@
           "sourceUrl": "https://www.thegoodguys.com.au/westinghouse-90cm-canopy-rangehood-stainless-steel-wrc904sd",
           "supports": "On 11 November the exact Australian WRC904SD page said the retailer orders it from the supplier after purchase. A separate anonymous check confirmed the notice. A postcode delivery date was unavailable.",
           "checkedOn": "2026-11-11"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "WRC904SD ordering and delivery check",
+          "publisher": "The Good Guys",
+          "sourceUrl": "https://www.thegoodguys.com.au/westinghouse-90cm-canopy-rangehood-stainless-steel-wrc904sd",
+          "supports": "On 15 December the exact model showed an ordering control and an in-stock listing without the earlier supplier-order notice in the purchase area. Two independent clean requests confirmed the monitor result. Postcode delivery was not verified.",
+          "checkedOn": "2026-12-15"
         }
       ],
       "image": {
