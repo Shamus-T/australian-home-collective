@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-18",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -18960,18 +18960,18 @@
       "linkLabel": "View at The Good Guys",
       "affiliate": true,
       "affiliateNetwork": "partnerize",
-      "editorialStatus": "approved",
+      "editorialStatus": "paused",
       "researchOutcome": "research-supported",
       "evidenceConfidence": "moderate",
       "recallSafetyStatus": "clear",
       "lastReviewedOn": "2026-10-18",
-      "approvedForAffiliateUse": true,
+      "approvedForAffiliateUse": false,
       "affiliateValidation": {
-        "checkedOn": "2026-10-18",
-        "destinationStatus": "reachable",
-        "productIdentityStatus": "verified",
-        "australianAvailabilityStatus": "in-stock",
-        "listingStatus": "baseline-recorded",
+        "checkedOn": "2026-12-18",
+        "destinationStatus": "unreachable",
+        "productIdentityStatus": "unverified",
+        "australianAvailabilityStatus": "unavailable",
+        "listingStatus": "materially-changed",
         "specificationsStatus": "matched",
         "safetyComplianceStatus": "not-applicable",
         "trackingStatus": "verified"
@@ -19038,6 +19038,14 @@
           "sourceUrl": "https://cdn.shopify.com/s/files/1/0937/4495/5688/files/194974.pdf",
           "supports": "Read the exact-model instructions for safe use, care, installation/mounting and Australian warranty limitations.",
           "checkedOn": "2026-10-18"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "BW4501 retail listing unavailable",
+          "publisher": "The Good Guys",
+          "sourceUrl": "https://www.thegoodguys.com.au/uniden-43-full-hd-colour-baby-monitor-with-clamp-camera-bw4501",
+          "supports": "The Good Guys runs 50033394135, 50112669381 and 50180515820 reported HTTP 404 and no matching feed destination. A separate anonymous check confirmed the 404. The buying link is paused. Manufacturer discontinuation and store stock remain unknown.",
+          "checkedOn": "2026-12-18"
         }
       ],
       "image": {
@@ -26743,7 +26751,7 @@
       "guidePath": "/guides/bedside-table-setup-what-to-check-before-you-buy/",
       "name": "Brooklyn bedside table",
       "productType": "Two-drawer bedside table",
-      "summary": "A taller bedside option at 61cm, with a 58 × 40cm footprint and two drawers. Solid Mountain Ash is combined with veneer and composite timber; the whole unit is not solid timber. On 15 November 2026, Beds n Dreams showed the Brooklyn as out of stock for Queensland. Check availability for your delivery postcode.",
+      "summary": "At 61cm high, the Brooklyn has two drawers and a 58 × 40cm footprint. It combines solid Mountain Ash with veneer and composite timber. Beds n Dreams showed it as available in Queensland on 18 December 2026. Check delivery to your postcode.",
       "merchant": "Beds n Dreams",
       "destinationUrl": "https://bnd.prf.hn/click/camref:1110lSAJY/destination:https%3A%2F%2Fwww.bedsndreams.com.au%2Fproducts%2Fbrooklyn-bedside-table%3Fvariant%3D43488986890333",
       "linkLabel": "Check at Beds n Dreams",
@@ -26846,6 +26854,14 @@
           "sourceUrl": "https://www.bedsndreams.com.au/products/brooklyn-bedside-table?variant=43488986890333",
           "supports": "Two anonymous checks of variant 43488986890333 showed Out of Stock in Queensland. Availability in other states and a restock date were not established.",
           "checkedOn": "2026-11-15"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Queensland availability for the Brooklyn bedside table",
+          "publisher": "Beds n Dreams",
+          "sourceUrl": "https://www.bedsndreams.com.au/products/brooklyn-bedside-table?variant=43488986890333",
+          "supports": "Two clean checks of variant 43488986890333 on 18 December showed GET IT NOW in Queensland, with the selected variant and structured offer in agreement. Delivery to a particular postcode and availability elsewhere were not checked.",
+          "checkedOn": "2026-12-18"
         }
       ]
     },

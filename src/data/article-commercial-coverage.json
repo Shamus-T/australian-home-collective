@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-18",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -144,10 +144,10 @@
     {
       "guidePath": "/guides/baby-monitors-australia/",
       "title": "Baby Monitors for Australian Homes",
-      "reviewedOn": "2026-11-06",
+      "reviewedOn": "2026-12-18",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "e3b9213e54e6119950f4ce6d4b31053976e2bac54f1e6d496984b20f1a5dd6c5",
+      "reviewedSourceSha256": "a54777fde22d2985a2830519c8d5637080348ddbbe6bdba2b8413b010fa60c51",
       "requiredProductTypes": [
         {
           "label": "Audio, local-video and connected baby monitors",
@@ -157,14 +157,13 @@
         },
         {
           "label": "Larger dedicated-screen monitor with battery-backup camera",
-          "productIds": [
-            "tgg-monitor-large-baby-monitors-australia"
-          ]
+          "productIds": [],
+          "gapReason": "The Good Guys removed the BW4501 listing from its feed and the page returned HTTP 404. No other approved larger-screen model with camera battery backup was verified."
         }
       ],
       "supportingProductIds": [],
       "contextualRoutes": [],
-      "reviewScope": "Approved 18 October commercial repair: clean destination and stock review, exact-model retailer additions where applicable, researched product/variant selection and practical comparisons. Existing unrelated product research dates retained. National retailer listing availability is not postcode-level stock assurance. No affiliate redirects opened. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit."
+      "reviewScope": "Approved 18 October commercial repair: clean destination and stock review, exact-model retailer additions where applicable, researched product/variant selection and practical comparisons. Existing unrelated product research dates retained. National retailer listing availability is not postcode-level stock assurance. No affiliate redirects opened. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit. On 18 December 2026 the BW4501 listing returned HTTP 404 and had no matching Good Guys feed destination. Its larger-screen category remains open. The BW2511 remains a compact option with a mains-powered camera. No new model or affiliate destination was added."
     },
     {
       "guidePath": "/guides/baby-outing-essentials-what-to-pack-before-leaving-the-house/",
@@ -584,10 +583,10 @@
     {
       "guidePath": "/guides/bedside-table-setup-what-to-check-before-you-buy/",
       "title": "A Bedside Table That Fits the Room and Routine",
-      "reviewedOn": "2026-11-29",
+      "reviewedOn": "2026-12-18",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "b74e4d677bc1f1158caff750bc3fdf30888151681a61af6c55cb55dd9283fb4f",
+      "reviewedSourceSha256": "ba7bad6dc555faf9f6bf38a4418b3ffb180ac34270771a61201afb509312ade0",
       "requiredProductTypes": [
         {
           "label": "Bedside tables for lower and higher mattress setups",
@@ -602,7 +601,7 @@
         "/guides/bedroom-wardrobe-organisation-what-to-sort-before-buying-storage/",
         "/guides/under-bed-storage-what-to-measure-before-you-buy/"
       ],
-      "reviewScope": "3 November 2026: approved Beds n Dreams campaign, exact variants, dimensions, materials, warranty limitations, owner feedback, recall search and Queensland availability checked. Buying choices added without hands-on or nationwide-stock claims; older unrelated product research dates retained. See docs/editorial/beds-n-dreams-launch-2026-11-03.md. 15 November: Queensland stock rechecked for both bedside options. Regional warning added for Brooklyn. 29 November: added confirmed Queensland out-of-stock advice for the exact Capri Natural bedside variant; removed the stale available claim in the bedside comparison. Approved destinations, imagery, historical specifications and commission evidence retained. No nationwide availability inference. Evidence: tmp/availability-2026-11-29/."
+      "reviewScope": "3 November 2026: approved Beds n Dreams campaign, exact variants, dimensions, materials, warranty limitations, owner feedback, recall search and Queensland availability checked. Buying choices added without hands-on or nationwide-stock claims; older unrelated product research dates retained. See docs/editorial/beds-n-dreams-launch-2026-11-03.md. 15 November: Queensland stock rechecked for both bedside options. Regional warning added for Brooklyn. 29 November: added confirmed Queensland out-of-stock advice for the exact Capri Natural bedside variant; removed the stale available claim in the bedside comparison. Approved destinations, imagery, historical specifications and commission evidence retained. No nationwide availability inference. Evidence: tmp/availability-2026-11-29/. On 18 December 2026 the Queensland listing showed Brooklyn available again. Capri Natural remained out of stock in Queensland. Updated the comparison and Brooklyn card without inferring availability elsewhere."
     },
     {
       "guidePath": "/guides/best-kitchen-storage-ideas-small-australian-homes/",
