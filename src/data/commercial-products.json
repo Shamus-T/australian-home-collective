@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-19",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -1276,7 +1276,7 @@
       "testingStatus": "research-only",
       "testingNotes": "",
       "drawbacks": [
-        "One 35L box may be too small for a household wash load, and the front-access design costs more than a simple open basket.",
+        "Check the delivery date for your postcode before ordering. One 35L box may be too small for a full wash load and costs more than a simple open basket.",
         "Although marketed as stackable, an owner reports unstable stacking and the front panel coming out. Start with a single box; follow the supplied arrangement and check loaded stability before stacking.",
         "Fabric storage is not spill containment or a secure chemical cabinet. Keep it dry and clear of appliance ventilation."
       ],
@@ -1338,6 +1338,14 @@
           "sourceUrl": "https://www.productsafety.gov.au/recalls",
           "supports": "25 October brand/model search found no matching recall for Brabantia Stackable Laundry Box 35L. Unrelated brand search results were excluded. Absence of a search match is not safety certification.",
           "checkedOn": "2026-10-25"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black delivery timing",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders.",
+          "checkedOn": "2026-12-19"
         }
       ],
       "image": {
@@ -22713,7 +22721,7 @@
       "testingStatus": "research-only",
       "testingNotes": "",
       "drawbacks": [
-        "One 35L box may be too small for a household wash load, and the front-access design costs more than a simple open basket.",
+        "Check the delivery date for your postcode before ordering. One 35L box may be too small for a full wash load and costs more than a simple open basket.",
         "Although marketed as stackable, an owner reports unstable stacking and the front panel coming out. Start with a single box; follow the supplied arrangement and check loaded stability before stacking.",
         "Fabric storage is not spill containment or a secure chemical cabinet. Keep it dry and clear of appliance ventilation."
       ],
@@ -22775,6 +22783,14 @@
           "sourceUrl": "https://www.productsafety.gov.au/recalls",
           "supports": "25 October brand/model search found no matching recall for Brabantia Stackable Laundry Box 35L. Unrelated brand search results were excluded. Absence of a search match is not safety certification.",
           "checkedOn": "2026-10-25"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black delivery timing",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders.",
+          "checkedOn": "2026-12-19"
         }
       ],
       "image": {
@@ -22941,7 +22957,7 @@
       "testingStatus": "research-only",
       "testingNotes": "",
       "drawbacks": [
-        "One 35L box may be too small for a household wash load, and the front-access design costs more than a simple open basket.",
+        "Check the delivery date for your postcode before ordering. One 35L box may be too small for a full wash load and costs more than a simple open basket.",
         "Although marketed as stackable, an owner reports unstable stacking and the front panel coming out. Start with a single box; follow the supplied arrangement and check loaded stability before stacking.",
         "Fabric storage is not spill containment or a secure chemical cabinet. Keep it dry and clear of appliance ventilation."
       ],
@@ -23003,6 +23019,14 @@
           "sourceUrl": "https://www.productsafety.gov.au/recalls",
           "supports": "25 October brand/model search found no matching recall for Brabantia Stackable Laundry Box 35L. Unrelated brand search results were excluded. Absence of a search match is not safety certification.",
           "checkedOn": "2026-10-25"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black delivery timing",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders.",
+          "checkedOn": "2026-12-19"
         }
       ],
       "image": {
@@ -23169,7 +23193,7 @@
       "testingStatus": "research-only",
       "testingNotes": "",
       "drawbacks": [
-        "One 35L box may be too small for a household wash load, and the front-access design costs more than a simple open basket.",
+        "Check the delivery date for your postcode before ordering. One 35L box may be too small for a full wash load and costs more than a simple open basket.",
         "Although marketed as stackable, an owner reports unstable stacking and the front panel coming out. Start with a single box; follow the supplied arrangement and check loaded stability before stacking.",
         "Fabric storage is not spill containment or a secure chemical cabinet. Keep it dry and clear of appliance ventilation."
       ],
@@ -23231,6 +23255,14 @@
           "sourceUrl": "https://www.productsafety.gov.au/recalls",
           "supports": "25 October brand/model search found no matching recall for Brabantia Stackable Laundry Box 35L. Unrelated brand search results were excluded. Absence of a search match is not safety certification.",
           "checkedOn": "2026-10-25"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black delivery timing",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders.",
+          "checkedOn": "2026-12-19"
         }
       ],
       "image": {
