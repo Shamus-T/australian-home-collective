@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-23",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -1346,6 +1346,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
           "supports": "Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders.",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black dispatch estimate",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-23"
         }
       ],
       "image": {
@@ -22791,6 +22799,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
           "supports": "Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders.",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black dispatch estimate",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-23"
         }
       ],
       "image": {
@@ -23027,6 +23043,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
           "supports": "Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders.",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black dispatch estimate",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-23"
         }
       ],
       "image": {
@@ -23263,6 +23287,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
           "supports": "Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders.",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black dispatch estimate",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-23"
         }
       ],
       "image": {
@@ -26432,7 +26464,7 @@
       "guidePath": "/guides/ceiling-fans-before-you-buy/",
       "name": "Hunter Pacific Next Creation V2 DC 52-inch White — NC2151",
       "productType": "132cm DC ceiling fan without light",
-      "summary": "A 132cm four-blade DC fan for a room that already has lighting. The exact white NC2151 includes a nine-speed reversing remote. Have an electrician confirm the blade sweep, structure and floor clearance before purchase; Wi-Fi, wall controls and pitched-ceiling accessories are separate options.",
+      "summary": "A 132cm four-blade DC fan for a room that already has lighting. The white NC2151 includes a nine-speed reversing remote. Check local stock before booking installation. Have an electrician confirm the blade sweep, structure and floor clearance before purchase; Wi-Fi, wall controls and pitched-ceiling accessories are separate options.",
       "merchant": "Amazon Australia",
       "destinationUrl": "https://www.amazon.com.au/dp/B0F2M58B3G?tag=ahc07-22",
       "linkLabel": "View at Amazon Australia",
@@ -26459,7 +26491,7 @@
       "drawbacks": [
         "No light is included. Smart modules, wall controls and the 38-degree pitched-ceiling kit cost extra and need installer confirmation; the standard fan is not an out-of-box answer to every sloping ceiling.",
         "Requires licensed electrical installation, structural support and at least 2.1m blade-to-floor clearance. Covered outdoor use must remain protected from wind and rain; do not treat it as an exposed-weather fan.",
-        "The reviewed Amazon seller is Sparky Mate; its manufacturer-authorised status was not established. Confirm eligibility before relying on Hunter Pacific cover. The seven-year headline is not seven years of whole-fan in-home service.",
+        "In October 2026, Amazon listed Sparky Mate as the seller. We could not confirm its authorised reseller status. Check the current seller with Hunter Pacific before relying on warranty cover. The seven-year headline does not mean seven years of whole-fan in-home service.",
         "Owner reports inspected are dated 2020–2023. They do not prove current-batch noise, reliability or bedroom suitability, and AHC has not tested this fan."
       ],
       "suitability": {
@@ -26545,6 +26577,14 @@
           "sourceUrl": "https://hunterpacificinternational.com.au/downloads/installation/Next-Creation-V2-installation-instruction-manual-NC-V2-IUM-v2-0_05-2022.pdf",
           "supports": "Licensed installation, approved controls, structure and isolation; minimum2.1m blade-to-floor clearance. Protected outdoor location only. Installer documentation essential. Current manufacturer warranty terms were checked separately from the installation instructions. No installation instructions rewritten as DIY advice.",
           "checkedOn": "2026-10-26"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Hunter Pacific NC2151 listing and seller check",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B0F2M58B3G",
+          "supports": "Two clean Amazon Australia checks on 23 December 2026 for B0F2M58B3G displayed currently unavailable with no restock date. The current seller could not be confirmed. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-23"
         }
       ]
     },
