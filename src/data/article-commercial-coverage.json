@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-25",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -107,10 +107,10 @@
     {
       "guidePath": "/guides/australian-made-gift-ideas-under-100/",
       "title": "Australian Made Home Gift Ideas Under $100",
-      "reviewedOn": "2026-10-11",
+      "reviewedOn": "2026-12-25",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "6d4723b6b393a0639ee26297d31da7f2949ad1ce8ce9dd558134f8012e3f4d0b",
+      "reviewedSourceSha256": "a8c9097ba2e1683734e64e8671f3e1d87a817fd5d4af0c33e0c5edcafd25c90c",
       "requiredProductTypes": [
         {
           "label": "Flavoured almond sampler gift box",
@@ -121,7 +121,7 @@
       ],
       "supportingProductIds": [],
       "contextualRoutes": [],
-      "reviewScope": "Source topic, product placement and known image coverage. Existing product review dates retained; this is not a fresh live availability check of every retailer listing."
+      "reviewScope": "Source topic, product placement and known image coverage. Existing product review dates retained; this is not a fresh live availability check of every retailer listing. Two clean checks of Amazon Australia listing B0H6DV5F7P on 25 December 2026 showed “Currently unavailable” with no restock date. Neither showed a delivery region. Local stock and arrival dates remain unverified. Existing product research dates retained."
     },
     {
       "guidePath": "/guides/baby-bath-time-essentials/",
@@ -668,10 +668,10 @@
     {
       "guidePath": "/guides/christmas-at-home-australia/",
       "title": "Christmas at Home: Trees, Lights and Decorating",
-      "reviewedOn": "2026-12-05",
+      "reviewedOn": "2026-12-25",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "034adc0e6f7f77e77689d77c6aaca15e5566214756618d1732de64f633c6bc97",
+      "reviewedSourceSha256": "99ad53087dec5a1a810bc1037ebe8b5db51e87733148da17cae5d6a6138e539f",
       "requiredProductTypes": [
         {
           "label": "Narrow unlit Christmas tree",
@@ -697,7 +697,7 @@
         "christmas-gift-taronga-almonds-flavoured-sampler"
       ],
       "contextualRoutes": [],
-      "reviewScope": "5 December: exact Costway CM20654 1.8 m tree and Nanoleaf NF084K05-20SLO 15 m kit reviewed and added with account-approved links. Storage remains paused with current limitations. See docs/editorial/christmas-products-2026-12-05.md."
+      "reviewScope": "5 December: exact Costway CM20654 1.8 m tree and Nanoleaf NF084K05-20SLO 15 m kit reviewed and added with account-approved links. Storage remains paused with current limitations. See docs/editorial/christmas-products-2026-12-05.md. Two clean checks of Amazon Australia listing B0H6DV5F7P on 25 December 2026 showed “Currently unavailable” with no restock date. Neither showed a delivery region. Local stock and arrival dates remain unverified. Existing product research dates retained."
     },
     {
       "guidePath": "/guides/cleaning-product-storage-what-to-check-before-buying-cabinets-or-caddies/",
@@ -2590,10 +2590,10 @@
     {
       "guidePath": "/guides/pet-travel-essentials-what-to-check-before-buying-car-travel-gear/",
       "title": "Pet Travel Essentials for Cars, Vet Visits and Short Trips",
-      "reviewedOn": "2026-11-14",
+      "reviewedOn": "2026-12-25",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "5c1bbf267c5b6e6aabdc45665a804742161007000b823f53fa9b61ffab875391",
+      "reviewedSourceSha256": "307be3e56fbfb0572238fedf7bbe138360b549093f0d3b08a09f7016f3ce8560",
       "requiredProductTypes": [
         {
           "label": "Vehicle restraints and pet carriers",
@@ -2611,7 +2611,7 @@
         "/guides/how-to-choose-the-right-dog-bed-for-your-home/",
         "/guides/pet-gates-barriers-and-room-separation-what-to-check-before-you-buy/"
       ],
-      "reviewScope": "Source topic, product placement and known image coverage. Existing product review dates retained; this is not a fresh live availability check of every retailer listing. Added the black Kurgo bench cover as a measured upholstery option."
+      "reviewScope": "Source topic, product placement and known image coverage. Existing product review dates retained; this is not a fresh live availability check of every retailer listing. Added the black Kurgo bench cover as a measured upholstery option. Two clean checks of Amazon Australia listing B0CZ6T5QJ3 on 25 December 2026 showed “Currently unavailable” with no restock date. Neither showed a delivery region. Local stock and arrival dates remain unverified. Existing product research dates retained."
     },
     {
       "guidePath": "/guides/portable-air-conditioners-australia/",
@@ -3124,10 +3124,10 @@
     {
       "guidePath": "/guides/small-bathroom-storage-what-to-check-before-buying-shelves-or-caddies/",
       "title": "Small Bathroom Storage That Actually Fits",
-      "reviewedOn": "2026-12-04",
+      "reviewedOn": "2026-12-25",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "17f51e6cf84192e8a57de1e717b3a861d259fd70a9579ce69406eb92cbe37c92",
+      "reviewedSourceSha256": "924bbef23cf63784b7595bd3ef15c7042462b948270a0b2730693c97f967f275",
       "requiredProductTypes": [
         {
           "label": "Freestanding vanity caddy",
@@ -3151,7 +3151,7 @@
       "contextualRoutes": [
         "/guides/shower-storage-what-to-check-before-buying-caddies-or-shelves/"
       ],
-      "reviewScope": "4 December identity maintenance: paused the changed SONGMICS destination, removed its buying claim and recorded the over-toilet shelf gap. Other approved products and research dates retained."
+      "reviewScope": "4 December identity maintenance: paused the changed SONGMICS destination, removed its buying claim and recorded the over-toilet shelf gap. Other approved products and research dates retained. Two clean checks of Amazon Australia listing B00R8KX8FE on 25 December 2026 showed an estimate of 9 to 10 days before dispatch. Neither showed a delivery region. Local stock and arrival dates remain unverified. Existing product research dates retained."
     },
     {
       "guidePath": "/guides/small-garage-storage-what-to-check-before-buying-shelves-or-racks/",

@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-25",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -3953,7 +3953,7 @@
       "guidePath": "/guides/pet-travel-essentials-what-to-check-before-buying-car-travel-gear/",
       "name": "eDog Heavy Duty Waterproof Dog Car Hammock",
       "productType": "Rear-seat pet hammock",
-      "summary": "A rear-seat cover with hammock panels intended to contain dirt and protect upholstery during routine pet travel.",
+      "summary": "A hammock to keep dirt off the rear seat. On 25 December 2026, Amazon Australia showed it as unavailable without specifying a region. Check delivery to your postcode before relying on it for a trip.",
       "merchant": "Amazon Australia",
       "destinationUrl": "https://www.amazon.com.au/dp/B0CZ6T5QJ3?tag=ahc07-22",
       "linkLabel": "View at Amazon Australia",
@@ -4045,6 +4045,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B0CZ6T5QJ3?tag=ahc07-22",
           "supports": "Displayed seller: eShopping Group. Buying options and delivery terms were inspected; seller, stock and delivery can change before purchase.",
           "checkedOn": "2026-10-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "eDog Heavy Duty Waterproof Dog Car Hammock availability notice",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B0CZ6T5QJ3",
+          "supports": "Two clean checks of Amazon Australia listing B0CZ6T5QJ3 on 25 December 2026 showed “Currently unavailable” with no restock date. Neither showed a delivery region. Local stock and arrival dates remain unverified. Existing product research dates retained.",
+          "checkedOn": "2026-12-25"
         }
       ],
       "image": {
@@ -5196,7 +5204,7 @@
       "guidePath": "/guides/small-bathroom-storage-what-to-check-before-buying-shelves-or-caddies/",
       "name": "Command BATH11-ES Shower Caddy",
       "productType": "Adhesive shower caddy",
-      "summary": "An adhesive-mounted caddy for smooth suitable surfaces where drilling is undesirable and the rated load is sufficient.",
+      "summary": "Check the adhesive strips suit your tiles and the caddy can hold your bottles. On 25 December 2026, Amazon Australia estimated 9 to 10 days before dispatch with no region shown. Check your postcode for an arrival date.",
       "merchant": "Amazon Australia",
       "destinationUrl": "https://www.amazon.com.au/dp/B00R8KX8FE?tag=ahc07-22",
       "linkLabel": "View at Amazon Australia",
@@ -5288,6 +5296,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B00R8KX8FE?tag=ahc07-22",
           "supports": "Displayed seller: Woux LLC. Buying options and delivery terms were inspected; seller, stock and delivery can change before purchase.",
           "checkedOn": "2026-10-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Command BATH11-ES Shower Caddy dispatch estimate",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B00R8KX8FE",
+          "supports": "Two clean checks of Amazon Australia listing B00R8KX8FE on 25 December 2026 showed an estimate of 9 to 10 days before dispatch. Neither showed a delivery region. Local stock and arrival dates remain unverified. Existing product research dates retained.",
+          "checkedOn": "2026-12-25"
         }
       ],
       "image": {
@@ -9673,7 +9689,7 @@
       "guidePath": "/guides/australian-made-gift-ideas-under-100/",
       "name": "Taronga Almonds Eight-Flavour Gift Pack",
       "productType": "Flavoured almond sampler gift box",
-      "summary": "An eight-flavour sampler of South Australian-grown almonds for a recipient whose food allergies, ingredients and storage needs have been checked first.",
+      "summary": "Eight flavours of South Australian almonds. Check ingredients and allergens first. On 25 December 2026, Amazon Australia showed the pack as unavailable without specifying a region. Check delivery to your postcode before choosing this gift.",
       "merchant": "Amazon Australia",
       "destinationUrl": "https://www.amazon.com.au/dp/B0H6DV5F7P?tag=ahc07-22",
       "linkLabel": "View the Taronga Almonds gift box at Amazon Australia",
@@ -9766,6 +9782,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B0H6DV5F7P?tag=ahc07-22",
           "supports": "Displayed seller: AUSCENTRAL. Buying options and delivery terms were inspected; seller, stock and delivery can change before purchase.",
           "checkedOn": "2026-10-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Taronga Almonds Eight-Flavour Gift Pack availability notice",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B0H6DV5F7P",
+          "supports": "Two clean checks of Amazon Australia listing B0H6DV5F7P on 25 December 2026 showed “Currently unavailable” with no restock date. Neither showed a delivery region. Local stock and arrival dates remain unverified. Existing product research dates retained.",
+          "checkedOn": "2026-12-25"
         }
       ]
     },
@@ -30320,7 +30344,7 @@
       "guidePath": "/guides/christmas-at-home-australia/",
       "name": "Taronga Almonds Eight-Flavour Gift Pack",
       "productType": "Flavoured almond sampler gift box",
-      "summary": "An eight-flavour sampler of South Australian-grown almonds for a recipient whose food allergies, ingredients and storage needs have been checked first.",
+      "summary": "Eight flavours of South Australian almonds. Check ingredients and allergens first. On 25 December 2026, Amazon Australia showed the pack as unavailable without specifying a region. Check delivery to your postcode before choosing this gift.",
       "merchant": "Amazon Australia",
       "destinationUrl": "https://www.amazon.com.au/dp/B0H6DV5F7P?tag=ahc07-22",
       "linkLabel": "View the Taronga Almonds gift box at Amazon Australia",
@@ -30413,6 +30437,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B0H6DV5F7P?tag=ahc07-22",
           "supports": "Displayed seller: AUSCENTRAL. Buying options and delivery terms were inspected; seller, stock and delivery can change before purchase.",
           "checkedOn": "2026-10-07"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Taronga Almonds Eight-Flavour Gift Pack availability notice",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B0H6DV5F7P",
+          "supports": "Two clean checks of Amazon Australia listing B0H6DV5F7P on 25 December 2026 showed “Currently unavailable” with no restock date. Neither showed a delivery region. Local stock and arrival dates remain unverified. Existing product research dates retained.",
+          "checkedOn": "2026-12-25"
         }
       ]
     },
