@@ -1,7 +1,7 @@
 {
   "$schema": "./commercial-products.schema.json",
   "version": 3,
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-26",
   "reviewIntervalDays": 180,
   "affiliatePrograms": {
     "amazon-australia": {
@@ -1354,6 +1354,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
           "supports": "Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified.",
           "checkedOn": "2026-12-23"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black backorder notice",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two clean Amazon Australia checks on 26 December 2026 for B07J495PF8 showed a temporary backorder with no delivery date, replacing the 23 December dispatch estimate. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-26"
         }
       ],
       "image": {
@@ -22831,6 +22839,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
           "supports": "Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified.",
           "checkedOn": "2026-12-23"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black backorder notice",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two clean Amazon Australia checks on 26 December 2026 for B07J495PF8 showed a temporary backorder with no delivery date, replacing the 23 December dispatch estimate. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-26"
         }
       ],
       "image": {
@@ -23075,6 +23091,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
           "supports": "Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified.",
           "checkedOn": "2026-12-23"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black backorder notice",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two clean Amazon Australia checks on 26 December 2026 for B07J495PF8 showed a temporary backorder with no delivery date, replacing the 23 December dispatch estimate. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-26"
         }
       ],
       "image": {
@@ -23319,6 +23343,14 @@
           "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
           "supports": "Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified.",
           "checkedOn": "2026-12-23"
+        },
+        {
+          "sourceType": "australian-availability-support",
+          "title": "Brabantia 35L Pepper Black backorder notice",
+          "publisher": "Amazon Australia",
+          "sourceUrl": "https://www.amazon.com.au/dp/B07J495PF8",
+          "supports": "Two clean Amazon Australia checks on 26 December 2026 for B07J495PF8 showed a temporary backorder with no delivery date, replacing the 23 December dispatch estimate. No delivery region was shown. Local stock and arrival dates remain unverified.",
+          "checkedOn": "2026-12-26"
         }
       ],
       "image": {

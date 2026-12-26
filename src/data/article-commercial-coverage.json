@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-26",
   "articles": [
     {
       "guidePath": "/australian-status-labels/",
@@ -1697,10 +1697,10 @@
     {
       "guidePath": "/guides/laundry-basket-storage-what-to-sort-before-buying-hampers-or-sorters/",
       "title": "Laundry Baskets That Suit the Routine",
-      "reviewedOn": "2026-12-23",
+      "reviewedOn": "2026-12-26",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "ebc3a3909f749bf6cdf435f19f1593a121463c28bd59c2c522989a4e8dc89673",
+      "reviewedSourceSha256": "9c16192d9b9abe0d8b655069ddf2c88672c7739b87d9e4bbf167fb99b968200f",
       "requiredProductTypes": [
         {
           "label": "Two-compartment laundry separation basket",
@@ -1743,7 +1743,7 @@
       "contextualRoutes": [
         "/guides/laundry-drying-space-what-to-measure-before-buying-airers-or-racks/"
       ],
-      "reviewScope": "25 October: refreshed only the matching six-model subset documented in docs/editorial/commercial-gap-priorities-2026-10-25.md; corrected fit, support and owner limitations. Other products retain their own dated reviews. Original article guidance otherwise unchanged. Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders. Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified."
+      "reviewScope": "25 October: refreshed only the matching six-model subset documented in docs/editorial/commercial-gap-priorities-2026-10-25.md; corrected fit, support and owner limitations. Other products retain their own dated reviews. Original article guidance otherwise unchanged. Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders. Two clean Amazon Australia checks on 26 December 2026 for B07J495PF8 showed a temporary backorder with no delivery date, replacing the 23 December dispatch estimate. No delivery region was shown. Local stock and arrival dates remain unverified."
     },
     {
       "guidePath": "/guides/laundry-drying-space-what-to-measure-before-buying-airers-or-racks/",
@@ -1811,10 +1811,10 @@
     {
       "guidePath": "/guides/laundry-storage-what-to-measure-and-check-before-you-buy/",
       "title": "Laundry Storage That Keeps Everyday Items Within Reach",
-      "reviewedOn": "2026-12-23",
+      "reviewedOn": "2026-12-26",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "6950cdf2e01bfaa6f74e7d767a15f3a128afedcf0d89b0076f251969f74c7b47",
+      "reviewedSourceSha256": "c8c9a7ccf911e6157fcd1abea22b98232add077487e56f3cbd133424618c7d3a",
       "requiredProductTypes": [
         {
           "label": "Two-compartment 90L laundry sorting hamper",
@@ -1845,7 +1845,7 @@
         "/guides/laundry-basket-storage-what-to-sort-before-buying-hampers-or-sorters/",
         "/guides/washing-machine-and-dryer-space-what-to-measure-before-buying-storage/"
       ],
-      "reviewScope": "25 October 2026: direct buying options added after fresh exact-model specifications, owner feedback, Australian seller/support, recall and clean availability review. See docs/editorial/commercial-gap-priorities-2026-10-25.md. Broader unsupported storage categories remain explicit gaps. 5 November availability maintenance: dated card advice now discloses the independently rechecked backorder, dispatch delay or unverified primary offer as applicable. Existing suitability, approved links and images retained. See tmp/availability-2026-11-05/amazon-advice.json. Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders. Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified."
+      "reviewScope": "25 October 2026: direct buying options added after fresh exact-model specifications, owner feedback, Australian seller/support, recall and clean availability review. See docs/editorial/commercial-gap-priorities-2026-10-25.md. Broader unsupported storage categories remain explicit gaps. 5 November availability maintenance: dated card advice now discloses the independently rechecked backorder, dispatch delay or unverified primary offer as applicable. Existing suitability, approved links and images retained. See tmp/availability-2026-11-05/amazon-advice.json. Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders. Two clean Amazon Australia checks on 26 December 2026 for B07J495PF8 showed a temporary backorder with no delivery date, replacing the 23 December dispatch estimate. No delivery region was shown. Local stock and arrival dates remain unverified."
     },
     {
       "guidePath": "/guides/laundry-tub-storage-what-to-check-before-buying-under-sink-organisers/",
@@ -2937,10 +2937,10 @@
     {
       "guidePath": "/guides/renter-friendly-laundry-storage-what-to-check-before-you-buy/",
       "title": "Laundry Storage for Renters",
-      "reviewedOn": "2026-12-23",
+      "reviewedOn": "2026-12-26",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "a9e3c781ce439c7fd8855abc3d695692ed3f684d0c5ea21c09f99a8a6f49f895",
+      "reviewedSourceSha256": "4bf644642aa7da5351f0df44d233e9633e9a69fe79b1e86ceb5342c2862d503c",
       "requiredProductTypes": [
         {
           "label": "Foldable drying rack",
@@ -2985,7 +2985,7 @@
         "/guides/washing-machine-and-dryer-space-what-to-measure-before-buying-storage/",
         "/guides/laundry-tub-storage-what-to-check-before-buying-under-sink-organisers/"
       ],
-      "reviewScope": "25 October 2026: direct buying options added after fresh exact-model specifications, owner feedback, Australian seller/support, recall and clean availability review. See docs/editorial/commercial-gap-priorities-2026-10-25.md. Broader unsupported storage categories remain explicit gaps. 5 November availability maintenance: dated card advice now discloses the independently rechecked backorder, dispatch delay or unverified primary offer as applicable. Existing suitability, approved links and images retained. See tmp/availability-2026-11-05/amazon-advice.json. Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders. Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified."
+      "reviewScope": "25 October 2026: direct buying options added after fresh exact-model specifications, owner feedback, Australian seller/support, recall and clean availability review. See docs/editorial/commercial-gap-priorities-2026-10-25.md. Broader unsupported storage categories remain explicit gaps. 5 November availability maintenance: dated card advice now discloses the independently rechecked backorder, dispatch delay or unverified primary offer as applicable. Existing suitability, approved links and images retained. See tmp/availability-2026-11-05/amazon-advice.json. Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders. Two clean Amazon Australia checks on 26 December 2026 for B07J495PF8 showed a temporary backorder with no delivery date, replacing the 23 December dispatch estimate. No delivery region was shown. Local stock and arrival dates remain unverified."
     },
     {
       "guidePath": "/guides/reverse-cycle-heating-explained/",
@@ -3245,10 +3245,10 @@
     {
       "guidePath": "/guides/small-laundry-storage-what-to-check-before-buying-organisers/",
       "title": "Small Laundry Storage That Uses Tight Spaces Well",
-      "reviewedOn": "2026-12-23",
+      "reviewedOn": "2026-12-26",
       "intent": "buying",
       "editorialReason": null,
-      "reviewedSourceSha256": "a2edab45042bc2406f1b592fab0f524e98746e232fb26ebc4fd8699e20781250",
+      "reviewedSourceSha256": "c6a5d41fedd14129880b9449f8cc13fa1407a2197be231759112da1c4c7675d0",
       "requiredProductTypes": [
         {
           "label": "Collapsible laundry carry basket — 35 L",
@@ -3278,7 +3278,7 @@
       "contextualRoutes": [
         "/guides/washing-machine-and-dryer-space-what-to-measure-before-buying-storage/"
       ],
-      "reviewScope": "25 October 2026: direct buying options added after fresh exact-model specifications, owner feedback, Australian seller/support, recall and clean availability review. See docs/editorial/commercial-gap-priorities-2026-10-25.md. Broader unsupported storage categories remain explicit gaps. 5 November availability maintenance: dated card advice now discloses the independently rechecked backorder, dispatch delay or unverified primary offer as applicable. Existing suitability, approved links and images retained. See tmp/availability-2026-11-05/amazon-advice.json. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit. Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders. Two clean Amazon Australia checks on 23 December 2026 for B07J495PF8 showed an estimated 7 to 8 days before dispatch, superseding the 19 December backorder notice. No delivery region was shown. Local stock and arrival dates remain unverified."
+      "reviewScope": "25 October 2026: direct buying options added after fresh exact-model specifications, owner feedback, Australian seller/support, recall and clean availability review. See docs/editorial/commercial-gap-priorities-2026-10-25.md. Broader unsupported storage categories remain explicit gaps. 5 November availability maintenance: dated card advice now discloses the independently rechecked backorder, dispatch delay or unverified primary offer as applicable. Existing suitability, approved links and images retained. See tmp/availability-2026-11-05/amazon-advice.json. 6 November: moved the existing buying section after the relevant setup checks and made its shopping decision explicit. Two anonymous checks of Amazon Australia ASIN B07J495PF8 on 19 December 2026 showed a temporary backorder with no delivery date. No Australian delivery region was shown, so postcode stock and delivery remain unverified. The listing still invited orders. Two clean Amazon Australia checks on 26 December 2026 for B07J495PF8 showed a temporary backorder with no delivery date, replacing the 23 December dispatch estimate. No delivery region was shown. Local stock and arrival dates remain unverified."
     },
     {
       "guidePath": "/guides/smart-home-office-setup-compatibility-power-and-privacy/",
